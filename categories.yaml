@@ -1,0 +1,96 @@
+# Canonical spending categories — locked before any scraper code writes to DB.
+# To add a new issuer alias: add it under the relevant canonical key.
+# Never add a new top-level canonical category without explicit decision.
+canonical:
+  - dining
+  - travel
+  - groceries
+  - gas
+  - streaming
+  - drugstore
+  - entertainment
+  - online_shopping
+  - transit
+  - home_improvement
+  - business
+  - other
+
+aliases:
+  dining:
+    - restaurants
+    - eating_out
+    - dining_and_restaurants
+    - food_delivery
+    - restaurant
+    - dining_out
+    - dining_at_restaurants
+  travel:
+    - airlines
+    - hotels
+    - car_rentals
+    - flights
+    - hotel
+    - airline
+    - car_rental
+    - travel_and_transit
+    - travel_purchases
+    - travel_purchased_through_chase_travel
+    - other_travel_purchases
+  groceries:
+    - supermarkets
+    - grocery_stores
+    - grocery
+    - supermarket
+    - grocery_store
+    - us_supermarkets
+    - online_grocery_purchases
+  gas:
+    - gas_stations
+    - fuel
+    - gas_station
+    - us_gas_stations
+  streaming:
+    - streaming_services
+    - digital_entertainment
+    - streaming_service
+    - select_streaming
+    - select_streaming_services
+  drugstore:
+    - pharmacies
+    - pharmacy
+    - drug_store
+    - drug_stores
+    - us_drugstores
+  entertainment:
+    - entertainment_and_recreation
+    - recreation
+    - movies
+    - concerts
+  online_shopping:
+    - online_retail
+    - amazon
+    - internet_purchases
+    - us_online_retail
+  transit:
+    - public_transit
+    - ride_share
+    - rideshare
+    - taxis
+    - commuter_transit
+    - select_transit
+  home_improvement:
+    - hardware_stores
+    - home_goods
+    - home_and_garden
+  business:
+    - office_supplies
+    - shipping
+    - telecom
+    - advertising
+    - us_office_supply_stores
+    - internet_cable_phone
+  other:
+    - all_other_purchases
+    - everything_else
+    - base_rate
+    - all_purchases

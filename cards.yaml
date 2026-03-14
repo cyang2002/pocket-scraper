@@ -1,0 +1,27 @@
+# Card scraping configuration.
+#
+# Fill in each `id` value by looking up the card from the running API:
+#   curl -s "localhost:8080/api/cards?issuer=CHASE" | python3 -m json.tool
+#   curl -s "localhost:8080/api/cards?issuer=AMERICAN_EXPRESS" | python3 -m json.tool
+# The `id` field is the 32-char hex cardId from the upstream API.
+
+cards:
+  - id: "57f8a819c3bb4c6aa494016703281f35"
+    name: Chase Sapphire Preferred
+    issuer: chase
+    url: https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred
+
+  - id: "3a9ea798ce73485fc8456280fd4b1816"
+    name: Chase Freedom Unlimited
+    issuer: chase
+    url: https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited
+
+  - id: "cafe43d37256bec116dff4be6cced2cf"
+    name: American Express Gold Card
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/gold-card/
+
+  - id: "04abf9273e03fbe626fe80a9ffd53523"
+    name: Blue Cash Preferred Card from American Express
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred-card-from-american-express/

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Data — SQLite DB is local, not committed
+data/
+
+# Playwright
+.playwright/
+
+# IDE
+.idea/
+.vscode/
