@@ -1,8 +1,4 @@
-"""
-SQLite write layer for scraper.
-Both Python scraper and Spring Boot read/write the same SQLite file.
-WAL mode is set on every connection to allow concurrent access.
-"""
+"""SQLite read/write layer. WAL mode enabled for concurrent access."""
 from __future__ import annotations
 import sqlite3
 from pathlib import Path

@@ -1,7 +1,4 @@
-crawl4ai>=0.8.0
-tenacity
 pyyaml
-requests
 beautifulsoup4
 playwright
 pytest
