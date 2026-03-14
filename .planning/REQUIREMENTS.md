@@ -71,29 +71,29 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| INFRA-01 | — | Pending |
-| INFRA-02 | — | Pending |
-| CAPONE-01 | — | Pending |
-| CAPONE-02 | — | Pending |
-| CAPONE-03 | — | Pending |
-| CITI-01 | — | Pending |
-| CITI-02 | — | Pending |
-| CITI-03 | — | Pending |
-| DISC-01 | — | Pending |
-| DISC-02 | — | Pending |
-| DISC-03 | — | Pending |
-| USB-01 | — | Pending |
-| USB-02 | — | Pending |
-| USB-03 | — | Pending |
-| BILT-01 | — | Pending |
-| BILT-02 | — | Pending |
-| BILT-03 | — | Pending |
+| INFRA-01 | Phase 1 | Pending |
+| INFRA-02 | Phase 1 | Pending |
+| CAPONE-01 | Phase 2 | Pending |
+| CAPONE-02 | Phase 2 | Pending |
+| CAPONE-03 | Phase 2 | Pending |
+| CITI-01 | Phase 2 | Pending |
+| CITI-02 | Phase 2 | Pending |
+| CITI-03 | Phase 2 | Pending |
+| DISC-01 | Phase 2 | Pending |
+| DISC-02 | Phase 2 | Pending |
+| DISC-03 | Phase 2 | Pending |
+| USB-01 | Phase 3 | Pending |
+| USB-02 | Phase 3 | Pending |
+| USB-03 | Phase 3 | Pending |
+| BILT-01 | Phase 3 | Pending |
+| BILT-02 | Phase 3 | Pending |
+| BILT-03 | Phase 3 | Pending |
 
 **Coverage:**
 - v1 requirements: 17 total
-- Mapped to phases: 0
-- Unmapped: 17 ⚠️ (to be resolved by roadmapper)
+- Mapped to phases: 17
+- Unmapped: 0 (complete)
 
 ---
 *Requirements defined: 2026-03-14*
-*Last updated: 2026-03-14 after initial definition*
+*Last updated: 2026-03-14 after roadmap creation*
