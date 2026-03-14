@@ -26,7 +26,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   1. Running main.py with a card from any new issuer produces no "unknown category dropped" warnings for expected earn rate categories
   2. An HTML example markdown file exists in the project (e.g. `html_dumps/`) for each of the five new issuers, showing the rendered earn rate section used by parser development
   3. categories.yaml aliases map every raw category string found in the new-issuer HTML dumps to a canonical category
-**Plans**: TBD
+**Plans**: 1 plan
+
+Plans:
+- [ ] 01-01-PLAN.md — Verify INFRA-02 (analysis.md), write alias discovery script, run it, get human mappings, extend categories.yaml
 
 ### Phase 2: First Wave Issuers
 **Goal**: Capital One, Citi, and Discover each have at least one card with earn rates stored in SQLite using the correct canonical categories
@@ -58,6 +61,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Infrastructure | 0/? | Not started | - |
+| 1. Infrastructure | 0/1 | Not started | - |
 | 2. First Wave Issuers | 0/? | Not started | - |
 | 3. Second Wave Issuers | 0/? | Not started | - |
