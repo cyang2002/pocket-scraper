@@ -1,0 +1,99 @@
+# Requirements: Pocket Scraper — Issuer Expansion
+
+**Defined:** 2026-03-14
+**Core Value:** Every card in the upstream API has accurate, normalized earn rate categories so the card optimization service can recommend the best card for any spend category.
+
+## v1 Requirements
+
+Requirements for the issuer expansion milestone.
+
+### Infrastructure
+
+- [ ] **INFRA-01**: categories.yaml aliases extended to cover raw category strings from all new issuers (no new issuer category silently dropped)
+- [ ] **INFRA-02**: HTML example markdown files exist per new issuer as parser development reference (stored in project, e.g. `html_dumps/` or `docs/`)
+
+### Capital One
+
+- [ ] **CAPONE-01**: At least one Capital One card entry in cards.yaml with valid cardId from upstream API
+- [ ] **CAPONE-02**: Capital One earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
+- [ ] **CAPONE-03**: Capital One parser (or seed script) follows existing patterns — PARSERS table entry or seed_*.py file
+
+### Citi
+
+- [ ] **CITI-01**: At least one Citi card entry in cards.yaml with valid cardId from upstream API
+- [ ] **CITI-02**: Citi earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
+- [ ] **CITI-03**: Citi parser (or seed script) follows existing patterns
+
+### Discover
+
+- [ ] **DISC-01**: At least one Discover card entry in cards.yaml with valid cardId from upstream API
+- [ ] **DISC-02**: Discover earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
+- [ ] **DISC-03**: Discover parser (or seed script) follows existing patterns
+
+### US Bank
+
+- [ ] **USB-01**: At least one US Bank card entry in cards.yaml with valid cardId from upstream API
+- [ ] **USB-02**: US Bank earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
+- [ ] **USB-03**: US Bank parser (or seed script) follows existing patterns
+
+### Bilt
+
+- [ ] **BILT-01**: At least one Bilt card entry in cards.yaml with valid cardId from upstream API
+- [ ] **BILT-02**: Bilt earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
+- [ ] **BILT-03**: Bilt parser (or seed script) follows existing patterns
+
+## v2 Requirements
+
+Deferred — expand after v1 issuers are working.
+
+### Full Catalog
+
+- **FULL-01**: All Chase cards from upstream API have earn rates scraped (currently only 2 of ~20+)
+- **FULL-02**: All Amex cards from upstream API have earn rates seeded (currently only 2)
+- **FULL-03**: All new issuer cards (beyond the initial one per issuer) covered
+
+### Additional Issuers
+
+- **ISSUER-01**: Any additional issuers beyond the initial 5 (e.g. Wells Fargo, Barclays, Bank of America)
+
+## Out of Scope
+
+| Feature | Reason |
+|---------|--------|
+| Scrape-then-fallback logic | Adds complexity; keep it simple — one approach per issuer |
+| Real-time data freshness / scheduling | Script is run on-demand; no scheduler needed for v1 |
+| New canonical categories | The existing 12-category vocabulary should cover new issuers; extend aliases, not the schema |
+| Web UI or API layer | This is a CLI data pipeline, not a service |
+
+## Traceability
+
+Which phases cover which requirements. Updated during roadmap creation.
+
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| INFRA-01 | — | Pending |
+| INFRA-02 | — | Pending |
+| CAPONE-01 | — | Pending |
+| CAPONE-02 | — | Pending |
+| CAPONE-03 | — | Pending |
+| CITI-01 | — | Pending |
+| CITI-02 | — | Pending |
+| CITI-03 | — | Pending |
+| DISC-01 | — | Pending |
+| DISC-02 | — | Pending |
+| DISC-03 | — | Pending |
+| USB-01 | — | Pending |
+| USB-02 | — | Pending |
+| USB-03 | — | Pending |
+| BILT-01 | — | Pending |
+| BILT-02 | — | Pending |
+| BILT-03 | — | Pending |
+
+**Coverage:**
+- v1 requirements: 17 total
+- Mapped to phases: 0
+- Unmapped: 17 ⚠️ (to be resolved by roadmapper)
+
+---
+*Requirements defined: 2026-03-14*
+*Last updated: 2026-03-14 after initial definition*
