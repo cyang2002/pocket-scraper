@@ -40,3 +40,8 @@ cards:
     name: Discover it Cash Back
     issuer: discover
     url: https://www.discover.com/credit-cards/cash-back/it-card.html
+
+  - id: "FETCH_FROM_API"
+    name: U.S. Bank Cash+ Visa Signature
+    issuer: usbank
+    url: https://www.usbank.com/credit-cards/cash-plus-visa-credit-card.html
