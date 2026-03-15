@@ -15,3 +15,7 @@ data/
 # IDE
 .idea/
 .vscode/
+
+# Environment / secrets
+.env
+.env.*
