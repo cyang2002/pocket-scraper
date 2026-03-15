@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
-sys.path.insert(0, str(Path(__file__).parent.parent))
-import seed_usbank  # ImportError RED until plan 02 ships  # noqa: E402
+sys.path.insert(0, str(Path(__file__).parent.parent / "seeds"))
+import seed_usbank  # noqa: E402
 
 from db import ensure_schema
 

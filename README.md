@@ -42,7 +42,7 @@ Results are written to `data/cardoptimizer.db` by default.
 
 3. Run `python3 main.py` — the LLM handles extraction automatically.
 
-If the issuer blocks crawl4ai, create a `seed_{issuer}.py` following the pattern in `seed_amex.py`.
+If the issuer blocks crawl4ai, create a `seeds/seed_{issuer}.py` following the pattern in `seeds/seed_amex.py`.
 
 ## Canonical Categories
 
@@ -75,9 +75,10 @@ normalizer.py         # Maps raw category strings to canonical values
 db.py                 # SQLite layer
 cards.yaml            # Cards to extract (add new cards here)
 categories.yaml       # Canonical categories and issuer-specific aliases
-seed_amex.py          # Hardcoded Amex rates (blocks headless browsers)
-seed_usbank.py        # Hardcoded US Bank rates (pending real card ID)
-seed_bilt.py          # Hardcoded Bilt rates (pending real card ID)
+seeds/
+  seed_amex.py        # Hardcoded Amex rates (blocks headless browsers)
+  seed_usbank.py      # Hardcoded US Bank rates (pending real card ID)
+  seed_bilt.py        # Hardcoded Bilt rates (pending real card ID)
 find_unknown_categories.py  # Dev tool: find unmapped category strings
 tests/                # pytest suite
 ```

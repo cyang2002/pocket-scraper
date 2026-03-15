@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Seed Bilt Mastercard earn rates. Update CARD_ID once the upstream API is running."""
+"""Seed US Bank Cash+ Visa Signature earn rates. Update CARD_ID once the upstream API is running."""
 import argparse
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 from db import DB_PATH, ensure_schema, upsert_earn_rate
 
 CARD_ID = "FETCH_FROM_API"
 
 RATES = [
-    (CARD_ID, "dining",  3.0, False, "At restaurants"),
-    (CARD_ID, "travel",  2.0, False, "On travel purchases"),
-    (CARD_ID, "other",   1.0, False, None),
+    (CARD_ID, "dining",           5.0, True,  "One of two 5% categories chosen by cardholder each quarter; capped at $2,000 combined per quarter then 1%"),
+    (CARD_ID, "home_improvement", 5.0, True,  "One of two 5% categories chosen by cardholder each quarter; capped at $2,000 combined per quarter then 1%"),
+    (CARD_ID, "gas",              2.0, True,  "2% everyday category chosen by cardholder each quarter"),
+    (CARD_ID, "other",            1.0, False, None),
 ]
 
 

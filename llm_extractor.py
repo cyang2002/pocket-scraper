@@ -109,7 +109,7 @@ async def extract_rates_from_html(html: str, card_name: str) -> list[dict]:
 
 
 def run_seed_fallback(issuer: str, db_path: Path) -> bool:
-    seed_script = Path(__file__).parent / f"seed_{issuer}.py"
+    seed_script = Path(__file__).parent / "seeds" / f"seed_{issuer}.py"
     if not seed_script.exists():
         return False
     log.warning("crawl4ai blocked for '%s' — falling back to seed_%s.py", issuer, issuer)
