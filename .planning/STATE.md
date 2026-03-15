@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 02-first-wave-issuers-02-01-PLAN.md
-last_updated: "2026-03-15T00:44:42.700Z"
+stopped_at: Completed 02-first-wave-issuers-02-02-PLAN.md
+last_updated: "2026-03-15T00:48:13.699Z"
 last_activity: 2026-03-14 — Roadmap created; ready to begin Phase 1 planning
 progress:
   total_phases: 3
   completed_phases: 1
   total_plans: 5
-  completed_plans: 2
+  completed_plans: 3
   percent: 0
 ---
 
@@ -52,6 +52,7 @@ Progress: [░░░░░░░░░░] 0%
 *Updated after each plan completion*
 | Phase 01-infrastructure P01 | 20 | 3 tasks | 1 files |
 | Phase 02-first-wave-issuers P01 | 1 | 2 tasks | 4 files |
+| Phase 02-first-wave-issuers P02 | 2 | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -68,6 +69,9 @@ Recent decisions affecting current work:
 - [Phase 01-infrastructure]: find_unknown_categories.py is a permanent re-run tool for after Phase 2 parsers are written
 - [Phase 01-infrastructure]: Canonical category list locked at 12: dining, travel, groceries, gas, streaming, drugstore, entertainment, online_shopping, transit, home_improvement, business, other
 - [Phase 02-first-wave-issuers]: Tests fail RED at creation time (Nyquist compliance) — implementations for capitalone/citi/discover seed scripts do not exist yet
+- [Phase 02-first-wave-issuers]: Use FETCH_FROM_API placeholder in cards.yaml and seed_capitalone.py — upstream API not running at execution time; never invent a cardId
+- [Phase 02-first-wave-issuers]: [Phase 02-first-wave-issuers]: Store 10x travel (hotels/rental cars) as headline rate for Capital One Venture X; 5x flights omitted due to UNIQUE(card_id, category) constraint
+- [Phase 02-first-wave-issuers]: [Phase 02-first-wave-issuers]: Capital One uses seed script (not PARSERS parser) — Angular SSR with changing _ngcontent-* attributes makes scrapers fragile
 
 ### Pending Todos
 
@@ -80,6 +84,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-15T00:44:42.698Z
-Stopped at: Completed 02-first-wave-issuers-02-01-PLAN.md
+Last session: 2026-03-15T00:48:13.697Z
+Stopped at: Completed 02-first-wave-issuers-02-02-PLAN.md
 Resume file: None

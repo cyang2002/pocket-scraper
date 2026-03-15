@@ -68,5 +68,5 @@ Phases execute in numeric order: 1 → 2 → 3
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Infrastructure | 1/1 | Complete   | 2026-03-15 |
-| 2. First Wave Issuers | 0/4 | Not started | - |
+| 2. First Wave Issuers | 2/4 | In Progress|  |
 | 3. Second Wave Issuers | 0/? | Not started | - |
