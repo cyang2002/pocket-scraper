@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 04-second-wave-issuers/04-01-PLAN.md
-last_updated: "2026-03-15T05:26:37.418Z"
+stopped_at: Completed 04-second-wave-issuers/04-03-PLAN.md
+last_updated: "2026-03-15T05:29:02.428Z"
 last_activity: 2026-03-14 — Roadmap created; ready to begin Phase 1 planning
 progress:
   total_phases: 4
   completed_phases: 3
   total_plans: 11
-  completed_plans: 9
+  completed_plans: 10
   percent: 0
 ---
 
@@ -59,6 +59,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 03-llm-powered-earn-rate-extraction P02 | 3 | 2 tasks | 2 files |
 | Phase 03-llm-powered-earn-rate-extraction P03 | 45 | 2 tasks | 3 files |
 | Phase 04-second-wave-issuers P01 | 2 | 3 tasks | 3 files |
+| Phase 04-second-wave-issuers P03 | 1 | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -90,6 +91,8 @@ Recent decisions affecting current work:
 - [Phase 03-llm-powered-earn-rate-extraction]: Anthropic tool-use API (tools parameter) used instead of raw JSON prompting for structured extraction
 - [Phase 04-second-wave-issuers]: Wave 0 tests commit RED intentionally (Nyquist compliance) — plans 02/03 must satisfy contracts
 - [Phase 04-second-wave-issuers]: Module-level import of seed_usbank/seed_bilt guarantees ImportError until plan 02/03 ships
+- [Phase 04-second-wave-issuers]: FETCH_FROM_API placeholder used for Bilt card_id — upstream API not running at execution time
+- [Phase 04-second-wave-issuers]: All Bilt earn rates non-rotating (is_rotating=False) — fixed earn rate structure only
 
 ### Roadmap Evolution
 
@@ -106,6 +109,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-15T05:26:37.417Z
-Stopped at: Completed 04-second-wave-issuers/04-01-PLAN.md
+Last session: 2026-03-15T05:29:02.427Z
+Stopped at: Completed 04-second-wave-issuers/04-03-PLAN.md
 Resume file: None
