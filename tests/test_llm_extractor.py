@@ -72,7 +72,7 @@ async def test_fetch_html_returns_tuple():
 async def test_normalize_haiku_output():
     # Tool-use response: content[0].input contains the structured data.
     mock_tool_block = MagicMock()
-    mock_tool_block.input = {"earn_rates": [{"category": "dining", "multiplier": 3.0, "caveats": None}]}
+    mock_tool_block.input = {"earn_rates": [{"category": "dining", "multiplier": 3.0, "is_rotating": False, "caveats": None}]}
 
     mock_message = MagicMock()
     mock_message.content = [mock_tool_block]
@@ -143,6 +143,7 @@ async def test_unmappable_category_skipped(tmp_db, caplog):
             {
                 "category": "supermarkets_and_grocery_stores_xyz",
                 "multiplier": 2.0,
+                "is_rotating": False,
                 "caveats": None,
             }
         ]

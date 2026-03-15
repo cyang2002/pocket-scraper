@@ -57,9 +57,10 @@ EARN_RATE_SCHEMA = {
                 "properties": {
                     "category": {"type": "string"},
                     "multiplier": {"type": "number"},
+                    "is_rotating": {"type": "boolean"},
                     "caveats": {"type": ["string", "null"]},
                 },
-                "required": ["category", "multiplier", "caveats"],
+                "required": ["category", "multiplier", "is_rotating", "caveats"],
                 "additionalProperties": False,
             },
         }
@@ -108,7 +109,7 @@ async def fetch_html(url: str) -> tuple[bool, str]:
 
 async def extract_rates_from_html(html: str, card_name: str) -> list[dict]:
     """Call Claude Haiku via tool-use to enforce JSON schema; return list of
-    {category, multiplier, caveats}."""
+    {category, multiplier, is_rotating, caveats}."""
     category_list = ", ".join(CANONICAL_CATEGORIES)
     client = anthropic.Anthropic()
 
@@ -132,8 +133,12 @@ async def extract_rates_from_html(html: str, card_name: str) -> list[dict]:
                     f"Extract earn rates for the {card_name} credit card from the page "
                     f"content below.\n"
                     f"Use ONLY these category names: {category_list}.\n"
-                    "For each earn rate return: category (string), multiplier (number, e.g. 3.0 "
-                    "for 3x or 3%), caveats (string with spending caps/restrictions, or null).\n"
+                    "For each earn rate return:\n"
+                    "  - category (string from the canonical list)\n"
+                    "  - multiplier (number, e.g. 3.0 for 3x or 3%)\n"
+                    "  - is_rotating (boolean — true if this rate applies to categories that "
+                    "rotate on a quarterly or periodic schedule, false otherwise)\n"
+                    "  - caveats (string with spending caps/restrictions/activation notes, or null)\n"
                     "If multiple rates exist for the same category, return only the headline/base "
                     "rate.\n\n"
                     f"{html}"
@@ -165,7 +170,7 @@ def run_seed_fallback(issuer: str, db_path: Path) -> bool:
 
 async def process_card(card: dict, db_path: Path) -> int:
     """
-    Orchestrate fetch -> strip -> extract -> normalize -> upsert for one card.
+    Orchestrate fetch -> extract -> normalize -> upsert for one card.
     Returns number of rows upserted.
     """
     card_id: str = card["id"]
@@ -200,7 +205,14 @@ async def process_card(card: dict, db_path: Path) -> int:
                 rate["category"],
             )
             continue
-        upsert_earn_rate(card_id, canonical, rate["multiplier"], rate["caveats"], db_path)
+        upsert_earn_rate(
+            card_id,
+            canonical,
+            rate["multiplier"],
+            rate.get("is_rotating", False),
+            rate["caveats"],
+            db_path,
+        )
         upserted += 1
 
     return upserted
