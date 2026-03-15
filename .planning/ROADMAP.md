@@ -41,7 +41,13 @@ Plans:
   3. Running main.py (or the appropriate seed script) writes at least one earn rate row per Discover card in SQLite with a valid canonical category
   4. Each new issuer's implementation is either a PARSERS table entry in main.py (scrapeable) or a seed_*.py file (blocked) — not a one-off approach
   5. cards.yaml contains a valid entry for each new card using the cardId from the upstream API
-**Plans**: TBD
+**Plans**: 4 plans
+
+Plans:
+- [ ] 02-01-PLAN.md — Wave 0: create test scaffolds (test_cards_yaml.py, test_seed_capitalone.py, test_seed_citi.py, test_seed_discover.py) — fail RED until implementations exist
+- [ ] 02-02-PLAN.md — Capital One: fetch cardId, add cards.yaml entry, write seed_capitalone.py
+- [ ] 02-03-PLAN.md — Citi: fetch cardId, add cards.yaml entry, write seed_citi.py
+- [ ] 02-04-PLAN.md — Discover: fetch cardId, add cards.yaml entry, write seed_discover.py
 
 ### Phase 3: Second Wave Issuers
 **Goal**: US Bank and Bilt each have at least one card with earn rates stored in SQLite using the correct canonical categories
@@ -62,5 +68,5 @@ Phases execute in numeric order: 1 → 2 → 3
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Infrastructure | 1/1 | Complete   | 2026-03-15 |
-| 2. First Wave Issuers | 0/? | Not started | - |
+| 2. First Wave Issuers | 0/4 | Not started | - |
 | 3. Second Wave Issuers | 0/? | Not started | - |
