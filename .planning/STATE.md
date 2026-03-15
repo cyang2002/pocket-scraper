@@ -79,6 +79,10 @@ Recent decisions affecting current work:
 - [Phase 02-first-wave-issuers]: FETCH_FROM_API placeholder used for Discover — upstream API unreachable at execution time
 - [Phase 02-first-wave-issuers]: Discover it Cash Back: store 1% base rate only; 5% rotating quarterly excluded due to UNIQUE(card_id, category) and no rotating canonical category
 
+### Roadmap Evolution
+
+- Phase 4 added: LLM-Powered Earn Rate Extraction — replace seed scripts and CSS parsers with Claude Haiku API extraction
+
 ### Pending Todos
 
 None yet.
