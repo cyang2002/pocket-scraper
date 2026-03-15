@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 02-first-wave-issuers-02-02-PLAN.md
-last_updated: "2026-03-15T00:48:13.699Z"
+stopped_at: Completed 02-first-wave-issuers-02-03-PLAN.md
+last_updated: "2026-03-15T00:50:42.617Z"
 last_activity: 2026-03-14 — Roadmap created; ready to begin Phase 1 planning
 progress:
   total_phases: 3
   completed_phases: 1
   total_plans: 5
-  completed_plans: 3
+  completed_plans: 4
   percent: 0
 ---
 
@@ -53,6 +53,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 01-infrastructure P01 | 20 | 3 tasks | 1 files |
 | Phase 02-first-wave-issuers P01 | 1 | 2 tasks | 4 files |
 | Phase 02-first-wave-issuers P02 | 2 | 2 tasks | 2 files |
+| Phase 02-first-wave-issuers P03 | 1 | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -72,6 +73,8 @@ Recent decisions affecting current work:
 - [Phase 02-first-wave-issuers]: Use FETCH_FROM_API placeholder in cards.yaml and seed_capitalone.py — upstream API not running at execution time; never invent a cardId
 - [Phase 02-first-wave-issuers]: [Phase 02-first-wave-issuers]: Store 10x travel (hotels/rental cars) as headline rate for Capital One Venture X; 5x flights omitted due to UNIQUE(card_id, category) constraint
 - [Phase 02-first-wave-issuers]: [Phase 02-first-wave-issuers]: Capital One uses seed script (not PARSERS parser) — Angular SSR with changing _ngcontent-* attributes makes scrapers fragile
+- [Phase 02-first-wave-issuers]: Use FETCH_FROM_API placeholder in cards.yaml and seed_citi.py — upstream API not running at execution time; never invent a cardId
+- [Phase 02-first-wave-issuers]: Citi uses Angular SPA — seed script more maintainable than CSS parser (_ngcontent-* attributes change on every build)
 
 ### Pending Todos
 
@@ -84,6 +87,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-15T00:48:13.697Z
-Stopped at: Completed 02-first-wave-issuers-02-02-PLAN.md
+Last session: 2026-03-15T00:50:42.615Z
+Stopped at: Completed 02-first-wave-issuers-02-03-PLAN.md
 Resume file: None
