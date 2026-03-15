@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 03-llm-powered-earn-rate-extraction-03-01-PLAN.md
-last_updated: "2026-03-15T03:43:54.919Z"
+stopped_at: Completed 03-llm-powered-earn-rate-extraction-03-02-PLAN.md
+last_updated: "2026-03-15T03:48:48.806Z"
 last_activity: 2026-03-14 — Roadmap created; ready to begin Phase 1 planning
 progress:
   total_phases: 4
   completed_phases: 2
   total_plans: 8
-  completed_plans: 6
+  completed_plans: 7
   percent: 0
 ---
 
@@ -56,6 +56,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 02-first-wave-issuers P03 | 1 | 2 tasks | 2 files |
 | Phase 02-first-wave-issuers P04 | 5 | 2 tasks | 2 files |
 | Phase 03-llm-powered-earn-rate-extraction P01 | 5 | 1 tasks | 1 files |
+| Phase 03-llm-powered-earn-rate-extraction P02 | 3 | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -80,6 +81,8 @@ Recent decisions affecting current work:
 - [Phase 02-first-wave-issuers]: FETCH_FROM_API placeholder used for Discover — upstream API unreachable at execution time
 - [Phase 02-first-wave-issuers]: Discover it Cash Back: store 1% base rate only; 5% rotating quarterly excluded due to UNIQUE(card_id, category) and no rotating canonical category
 - [Phase 03-llm-powered-earn-rate-extraction]: Test file imports llm_extractor at module level — guarantees ImportError RED until plan 02 ships
+- [Phase 03-llm-powered-earn-rate-extraction]: Used crawl4ai 0.4.248 (Python 3.9-compatible); 0.7.x requires Python 3.10+ for X|Y type union syntax
+- [Phase 03-llm-powered-earn-rate-extraction]: fetch_html/extract_rates_from_html/process_card are async coroutines — test stubs use await on all three
 
 ### Roadmap Evolution
 
@@ -96,6 +99,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-15T03:43:54.918Z
-Stopped at: Completed 03-llm-powered-earn-rate-extraction-03-01-PLAN.md
+Last session: 2026-03-15T03:48:48.805Z
+Stopped at: Completed 03-llm-powered-earn-rate-extraction-03-02-PLAN.md
 Resume file: None
