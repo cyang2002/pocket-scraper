@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 03-llm-powered-earn-rate-extraction-03-02-PLAN.md
-last_updated: "2026-03-15T03:48:48.806Z"
+stopped_at: Completed 03-llm-powered-earn-rate-extraction-03-03-PLAN.md
+last_updated: "2026-03-15T04:29:31.326Z"
 last_activity: 2026-03-14 — Roadmap created; ready to begin Phase 1 planning
 progress:
   total_phases: 4
-  completed_phases: 2
+  completed_phases: 3
   total_plans: 8
-  completed_plans: 7
+  completed_plans: 8
   percent: 0
 ---
 
@@ -57,6 +57,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 02-first-wave-issuers P04 | 5 | 2 tasks | 2 files |
 | Phase 03-llm-powered-earn-rate-extraction P01 | 5 | 1 tasks | 1 files |
 | Phase 03-llm-powered-earn-rate-extraction P02 | 3 | 2 tasks | 2 files |
+| Phase 03-llm-powered-earn-rate-extraction P03 | 45 | 2 tasks | 3 files |
 
 ## Accumulated Context
 
@@ -83,6 +84,9 @@ Recent decisions affecting current work:
 - [Phase 03-llm-powered-earn-rate-extraction]: Test file imports llm_extractor at module level — guarantees ImportError RED until plan 02 ships
 - [Phase 03-llm-powered-earn-rate-extraction]: Used crawl4ai 0.4.248 (Python 3.9-compatible); 0.7.x requires Python 3.10+ for X|Y type union syntax
 - [Phase 03-llm-powered-earn-rate-extraction]: fetch_html/extract_rates_from_html/process_card are async coroutines — test stubs use await on all three
+- [Phase 03-llm-powered-earn-rate-extraction]: main.py contains zero issuer-specific logic — all dispatch handled inside llm_extractor
+- [Phase 03-llm-powered-earn-rate-extraction]: is_rotating column added to earn_rates to capture rotating-category cards (Discover, Amex)
+- [Phase 03-llm-powered-earn-rate-extraction]: Anthropic tool-use API (tools parameter) used instead of raw JSON prompting for structured extraction
 
 ### Roadmap Evolution
 
@@ -99,6 +103,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-15T03:48:48.805Z
-Stopped at: Completed 03-llm-powered-earn-rate-extraction-03-02-PLAN.md
+Last session: 2026-03-15T04:29:31.324Z
+Stopped at: Completed 03-llm-powered-earn-rate-extraction-03-03-PLAN.md
 Resume file: None

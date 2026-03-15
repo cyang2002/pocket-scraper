@@ -14,7 +14,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Infrastructure** - Extend category aliases and collect HTML reference files for all new issuers (completed 2026-03-15)
 - [ ] **Phase 2: First Wave Issuers** - Add Capital One, Citi, and Discover (seed scripts, to be replaced by Phase 3)
-- [ ] **Phase 3: LLM-Powered Earn Rate Extraction** - Replace seed scripts and CSS parsers with Claude Haiku + crawl4ai; zero per-card maintenance
+- [x] **Phase 3: LLM-Powered Earn Rate Extraction** - Replace seed scripts and CSS parsers with Claude Haiku + crawl4ai; zero per-card maintenance (completed 2026-03-15)
 - [ ] **Phase 4: Second Wave Issuers** - Add US Bank and Bilt using the new LLM extraction system
 
 ## Phase Details
@@ -85,5 +85,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 |-------|----------------|--------|-----------|
 | 1. Infrastructure | 1/1 | Complete | 2026-03-15 |
 | 2. First Wave Issuers | 4/4 | Complete | 2026-03-15 |
-| 3. LLM-Powered Earn Rate Extraction | 1/3 | In Progress|  |
+| 3. LLM-Powered Earn Rate Extraction | 3/3 | Complete   | 2026-03-15 |
 | 4. Second Wave Issuers | 0/? | Not started | - |
