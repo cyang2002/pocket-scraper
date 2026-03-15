@@ -9,8 +9,12 @@ venv/
 # Data — SQLite DB is local, not committed
 data/
 
-# Playwright
+# Dev artifacts
+html_dumps/
 .playwright/
+
+# Planning
+.planning/
 
 # IDE
 .idea/

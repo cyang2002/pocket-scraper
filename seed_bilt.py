@@ -1,19 +1,5 @@
 #!/usr/bin/env python3
-"""Seed Bilt Mastercard earn rates manually.
-
-Run directly to populate earn_rates while card_id is FETCH_FROM_API:
-    python seed_bilt.py --db path/to/earn_rates.db
-
-Earn rate structure (confirmed from CONTEXT.md locked decision):
-- 3x points on dining
-- 2x points on travel
-- 1x points on all other purchases
-
-No rotating categories — Bilt has fixed earn rates (is_rotating=False for all rows).
-
-Note: card_id will be "FETCH_FROM_API" until the upstream API is running.
-Re-seed with the real cardId once cards.yaml is updated.
-"""
+"""Seed Bilt Mastercard earn rates. Update CARD_ID once the upstream API is running."""
 import argparse
 import sys
 from pathlib import Path
@@ -21,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from db import DB_PATH, ensure_schema, upsert_earn_rate
 
-CARD_ID = "FETCH_FROM_API"  # Replace when upstream API runs
+CARD_ID = "FETCH_FROM_API"
 
 RATES = [
     (CARD_ID, "dining",  3.0, False, "At restaurants"),
@@ -31,7 +17,7 @@ RATES = [
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Seed Bilt Mastercard earn rates")
+    ap = argparse.ArgumentParser()
     ap.add_argument("--db", default=DB_PATH, type=Path)
     args = ap.parse_args()
     ensure_schema(args.db)

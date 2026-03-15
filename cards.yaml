@@ -1,10 +1,3 @@
-# Card scraping configuration.
-#
-# Fill in each `id` value by looking up the card from the running API:
-#   curl -s "localhost:8080/api/cards?issuer=CHASE" | python3 -m json.tool
-#   curl -s "localhost:8080/api/cards?issuer=AMERICAN_EXPRESS" | python3 -m json.tool
-# The `id` field is the 32-char hex cardId from the upstream API.
-
 cards:
   - id: "57f8a819c3bb4c6aa494016703281f35"
     name: Chase Sapphire Preferred
