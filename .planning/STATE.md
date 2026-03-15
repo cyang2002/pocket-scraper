@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Phase 1 context gathered
-last_updated: "2026-03-14T20:36:14.752Z"
+stopped_at: Completed 01-infrastructure-01-01-PLAN.md
+last_updated: "2026-03-15T00:26:17.255Z"
 last_activity: 2026-03-14 — Roadmap created; ready to begin Phase 1 planning
 progress:
   total_phases: 3
-  completed_phases: 0
-  total_plans: 0
-  completed_plans: 0
+  completed_phases: 1
+  total_plans: 1
+  completed_plans: 1
   percent: 0
 ---
 
@@ -50,6 +50,7 @@ Progress: [░░░░░░░░░░] 0%
 - Trend: —
 
 *Updated after each plan completion*
+| Phase 01-infrastructure P01 | 20 | 3 tasks | 1 files |
 
 ## Accumulated Context
 
@@ -62,6 +63,9 @@ Recent decisions affecting current work:
 - One card per issuer for v1 — validate approach before full catalog
 - Hardcode blocked issuers (no fallback logic) — one approach per issuer
 - Any non-Chase issuer may block headless browsers; test first, seed if needed
+- [Phase 01-infrastructure]: All 189 candidate strings from find_unknown_categories.py are false positives (nav/marketing copy) — 0 aliases added; categories.yaml unchanged
+- [Phase 01-infrastructure]: find_unknown_categories.py is a permanent re-run tool for after Phase 2 parsers are written
+- [Phase 01-infrastructure]: Canonical category list locked at 12: dining, travel, groceries, gas, streaming, drugstore, entertainment, online_shopping, transit, home_improvement, business, other
 
 ### Pending Todos
 
@@ -74,6 +78,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-14T20:36:14.744Z
-Stopped at: Phase 1 context gathered
-Resume file: .planning/phases/01-infrastructure/01-CONTEXT.md
+Last session: 2026-03-15T00:26:17.253Z
+Stopped at: Completed 01-infrastructure-01-01-PLAN.md
+Resume file: None

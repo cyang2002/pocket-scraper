@@ -12,7 +12,7 @@ Expand the existing Chase + Amex pipeline to cover five new issuers (Capital One
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Infrastructure** - Extend category aliases and collect HTML reference files for all new issuers
+- [x] **Phase 1: Infrastructure** - Extend category aliases and collect HTML reference files for all new issuers (completed 2026-03-15)
 - [ ] **Phase 2: First Wave Issuers** - Add Capital One, Citi, and Discover (parser or seed script per issuer)
 - [ ] **Phase 3: Second Wave Issuers** - Add US Bank and Bilt (parser or seed script per issuer)
 
@@ -61,6 +61,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Infrastructure | 0/1 | Not started | - |
+| 1. Infrastructure | 1/1 | Complete   | 2026-03-15 |
 | 2. First Wave Issuers | 0/? | Not started | - |
 | 3. Second Wave Issuers | 0/? | Not started | - |

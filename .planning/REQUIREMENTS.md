@@ -9,8 +9,8 @@ Requirements for the issuer expansion milestone.
 
 ### Infrastructure
 
-- [ ] **INFRA-01**: categories.yaml aliases extended to cover raw category strings from all new issuers (no new issuer category silently dropped)
-- [ ] **INFRA-02**: HTML example markdown files exist per new issuer as parser development reference (stored in project, e.g. `html_dumps/` or `docs/`)
+- [x] **INFRA-01**: categories.yaml aliases extended to cover raw category strings from all new issuers (no new issuer category silently dropped)
+- [x] **INFRA-02**: HTML example markdown files exist per new issuer as parser development reference (stored in project, e.g. `html_dumps/` or `docs/`)
 
 ### Capital One
 
@@ -71,8 +71,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| INFRA-01 | Phase 1 | Pending |
-| INFRA-02 | Phase 1 | Pending |
+| INFRA-01 | Phase 1 | Complete |
+| INFRA-02 | Phase 1 | Complete |
 | CAPONE-01 | Phase 2 | Pending |
 | CAPONE-02 | Phase 2 | Pending |
 | CAPONE-03 | Phase 2 | Pending |
