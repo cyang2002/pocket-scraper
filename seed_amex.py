@@ -39,7 +39,7 @@ def main() -> None:
 
     ensure_schema(args.db)
     for card_id, category, multiplier, caveats in RATES:
-        upsert_earn_rate(card_id, category, multiplier, caveats, args.db)
+        upsert_earn_rate(card_id, category, multiplier, False, caveats, args.db)
         print(f"  {multiplier}x  {category:<20s}  ({card_id[:8]}...)")
 
     print(f"\nSeeded {len(RATES)} rows into {args.db}")
