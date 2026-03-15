@@ -25,12 +25,15 @@ async def _run(args: argparse.Namespace) -> None:
 
     cards = yaml.safe_load(args.cards.read_text()).get("cards", [])
 
-    total = 0
-    for card in cards:
+    async def _process(card: dict) -> int:
         try:
-            total += await llm_extractor.process_card(card, args.db)
+            return await llm_extractor.process_card(card, args.db)
         except Exception:
             log.exception("Unexpected error processing %s", card.get("name", card.get("url")))
+            return 0
+
+    results = await asyncio.gather(*(_process(card) for card in cards))
+    total = sum(results)
 
     log.info("Done — %d earn rate rows upserted.", total)
 

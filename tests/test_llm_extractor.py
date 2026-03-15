@@ -46,6 +46,8 @@ async def test_fetch_html_returns_tuple():
     mock_result = MagicMock()
     mock_result.success = True
     mock_result.html = "<html/>"
+    mock_result.fit_markdown = "some markdown"
+    mock_result.markdown = None
 
     mock_crawler = AsyncMock()
     mock_crawler.__aenter__ = AsyncMock(return_value=mock_crawler)
@@ -57,9 +59,9 @@ async def test_fetch_html_returns_tuple():
 
     assert isinstance(result, tuple), "fetch_html should return a tuple"
     assert len(result) == 2, "fetch_html should return a 2-tuple"
-    success, html = result
+    success, content = result
     assert success is True
-    assert html == "<html/>"
+    assert content == "some markdown"
 
 
 # ---------------------------------------------------------------------------
@@ -68,34 +70,17 @@ async def test_fetch_html_returns_tuple():
 
 @pytest.mark.asyncio
 async def test_normalize_haiku_output():
-    import json
-
-    haiku_payload = json.dumps(
-        {"earn_rates": [{"category": "dining", "multiplier": 3.0, "caveats": None}]}
-    )
-
-    mock_content = MagicMock()
-    mock_content.text = haiku_payload
+    # Tool-use response: content[0].input contains the structured data.
+    mock_tool_block = MagicMock()
+    mock_tool_block.input = {"earn_rates": [{"category": "dining", "multiplier": 3.0, "caveats": None}]}
 
     mock_message = MagicMock()
-    mock_message.content = [mock_content]
+    mock_message.content = [mock_tool_block]
 
     mock_client = MagicMock()
     mock_client.messages.create.return_value = mock_message
 
-    mock_crawl_result = MagicMock()
-    mock_crawl_result.success = True
-    mock_crawl_result.html = "<html><body><p>3x dining</p></body></html>"
-
-    mock_crawler = AsyncMock()
-    mock_crawler.__aenter__ = AsyncMock(return_value=mock_crawler)
-    mock_crawler.__aexit__ = AsyncMock(return_value=False)
-    mock_crawler.arun = AsyncMock(return_value=mock_crawl_result)
-
-    with (
-        patch("llm_extractor.AsyncWebCrawler", return_value=mock_crawler),
-        patch("llm_extractor.anthropic.Anthropic", return_value=mock_client),
-    ):
+    with patch("llm_extractor.anthropic.Anthropic", return_value=mock_client):
         rates = await llm_extractor.extract_rates_from_html(
             "<html><body><p>3x dining</p></body></html>", "Test Card"
         )
@@ -151,25 +136,20 @@ async def test_fallback_triggered_on_block(tmp_db, caplog):
 
 @pytest.mark.asyncio
 async def test_unmappable_category_skipped(tmp_db, caplog):
-    import json
-
-    haiku_payload = json.dumps(
-        {
-            "earn_rates": [
-                {
-                    "category": "supermarkets_and_grocery_stores_xyz",
-                    "multiplier": 2.0,
-                    "caveats": None,
-                }
-            ]
-        }
-    )
-
-    mock_content = MagicMock()
-    mock_content.text = haiku_payload
+    # Tool-use response: content[0].input contains the structured data.
+    mock_tool_block = MagicMock()
+    mock_tool_block.input = {
+        "earn_rates": [
+            {
+                "category": "supermarkets_and_grocery_stores_xyz",
+                "multiplier": 2.0,
+                "caveats": None,
+            }
+        ]
+    }
 
     mock_message = MagicMock()
-    mock_message.content = [mock_content]
+    mock_message.content = [mock_tool_block]
 
     mock_client = MagicMock()
     mock_client.messages.create.return_value = mock_message
@@ -177,6 +157,8 @@ async def test_unmappable_category_skipped(tmp_db, caplog):
     mock_crawl_result = MagicMock()
     mock_crawl_result.success = True
     mock_crawl_result.html = "<html><body><p>2x groceries</p></body></html>"
+    mock_crawl_result.fit_markdown = "2x groceries"
+    mock_crawl_result.markdown = None
 
     mock_crawler = AsyncMock()
     mock_crawler.__aenter__ = AsyncMock(return_value=mock_crawler)

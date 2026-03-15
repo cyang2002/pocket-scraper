@@ -11,7 +11,6 @@ Public API:
 from __future__ import annotations
 
 import asyncio
-import json
 import logging
 import subprocess
 import sys
@@ -83,38 +82,68 @@ def strip_html(html: str) -> str:
 
 
 async def fetch_html(url: str) -> tuple[bool, str]:
-    """Fetch a JS-rendered page via crawl4ai. Returns (success, html)."""
+    """Fetch a JS-rendered page via crawl4ai. Returns (success, text_content).
+
+    Prefers fit_markdown > markdown > html so the LLM receives clean prose
+    rather than raw markup.  For JS-heavy SPAs a small scroll is injected to
+    trigger lazy-loading, and a generous page_timeout is set.
+    """
     browser_conf = BrowserConfig(headless=True)
-    run_conf = CrawlerRunConfig(cache_mode=CacheMode.BYPASS)
+    run_conf = CrawlerRunConfig(
+        cache_mode=CacheMode.BYPASS,
+        page_timeout=30000,
+        word_count_threshold=50,
+        js_code="window.scrollTo(0, document.body.scrollHeight);",
+    )
     async with AsyncWebCrawler(config=browser_conf) as crawler:
         result = await crawler.arun(url=url, config=run_conf)
-    return result.success, result.html or ""
+
+    # Prefer the cleanest representation available.
+    content = result.fit_markdown or result.markdown or result.html or ""
+    # markdown_v2 is a MarkdownGenerationResult object — extract its raw_markdown if needed.
+    if not isinstance(content, str):
+        content = getattr(content, "raw_markdown", "") or ""
+    return result.success, content
 
 
 async def extract_rates_from_html(html: str, card_name: str) -> list[dict]:
-    """Call Claude Haiku with JSON schema; return list of {category, multiplier, caveats}."""
+    """Call Claude Haiku via tool-use to enforce JSON schema; return list of
+    {category, multiplier, caveats}."""
     category_list = ", ".join(CANONICAL_CATEGORIES)
     client = anthropic.Anthropic()
+
+    tools = [
+        {
+            "name": "extract_earn_rates",
+            "description": "Extract earn rates from credit card page content",
+            "input_schema": EARN_RATE_SCHEMA,
+        }
+    ]
+
     response = client.messages.create(
-        model="claude-haiku-4-5",
+        model="claude-haiku-4-5-20251001",
         max_tokens=1024,
+        tools=tools,
+        tool_choice={"type": "tool", "name": "extract_earn_rates"},
         messages=[
             {
                 "role": "user",
                 "content": (
-                    f"Extract earn rates for the {card_name} credit card from the HTML below.\n"
+                    f"Extract earn rates for the {card_name} credit card from the page "
+                    f"content below.\n"
                     f"Use ONLY these category names: {category_list}.\n"
                     "For each earn rate return: category (string), multiplier (number, e.g. 3.0 "
                     "for 3x or 3%), caveats (string with spending caps/restrictions, or null).\n"
                     "If multiple rates exist for the same category, return only the headline/base "
                     "rate.\n\n"
-                    f"<html>{html}</html>"
+                    f"{html}"
                 ),
             }
         ],
-        output_config={"format": {"type": "json_schema", "schema": EARN_RATE_SCHEMA}},
     )
-    return json.loads(response.content[0].text)["earn_rates"]
+
+    # Tool-use response: first content block is a ToolUseBlock with .input dict.
+    return response.content[0].input["earn_rates"]
 
 
 def run_seed_fallback(issuer: str, db_path: Path) -> bool:
@@ -136,7 +165,7 @@ def run_seed_fallback(issuer: str, db_path: Path) -> bool:
 
 async def process_card(card: dict, db_path: Path) -> int:
     """
-    Orchestrate fetch → strip → extract → normalize → upsert for one card.
+    Orchestrate fetch -> strip -> extract -> normalize -> upsert for one card.
     Returns number of rows upserted.
     """
     card_id: str = card["id"]
@@ -149,7 +178,7 @@ async def process_card(card: dict, db_path: Path) -> int:
         log.warning("[%s] Placeholder card_id '%s' — skipping", card_name, card_id)
         return 0
 
-    ok, html = await fetch_html(url)
+    ok, content = await fetch_html(url)
     if not ok:
         log.warning(
             "crawl4ai blocked for issuer '%s' (%s) — attempting seed fallback",
@@ -159,8 +188,7 @@ async def process_card(card: dict, db_path: Path) -> int:
         run_seed_fallback(issuer, db_path)
         return 0
 
-    stripped = strip_html(html)
-    rates = await extract_rates_from_html(stripped, card_name)
+    rates = await extract_rates_from_html(content, card_name)
 
     upserted = 0
     for rate in rates:
