@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Phase 4 context gathered
-last_updated: "2026-03-15T04:47:00.471Z"
+stopped_at: Completed 04-second-wave-issuers/04-01-PLAN.md
+last_updated: "2026-03-15T05:26:37.418Z"
 last_activity: 2026-03-14 — Roadmap created; ready to begin Phase 1 planning
 progress:
   total_phases: 4
   completed_phases: 3
-  total_plans: 8
-  completed_plans: 8
+  total_plans: 11
+  completed_plans: 9
   percent: 0
 ---
 
@@ -58,6 +58,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 03-llm-powered-earn-rate-extraction P01 | 5 | 1 tasks | 1 files |
 | Phase 03-llm-powered-earn-rate-extraction P02 | 3 | 2 tasks | 2 files |
 | Phase 03-llm-powered-earn-rate-extraction P03 | 45 | 2 tasks | 3 files |
+| Phase 04-second-wave-issuers P01 | 2 | 3 tasks | 3 files |
 
 ## Accumulated Context
 
@@ -87,6 +88,8 @@ Recent decisions affecting current work:
 - [Phase 03-llm-powered-earn-rate-extraction]: main.py contains zero issuer-specific logic — all dispatch handled inside llm_extractor
 - [Phase 03-llm-powered-earn-rate-extraction]: is_rotating column added to earn_rates to capture rotating-category cards (Discover, Amex)
 - [Phase 03-llm-powered-earn-rate-extraction]: Anthropic tool-use API (tools parameter) used instead of raw JSON prompting for structured extraction
+- [Phase 04-second-wave-issuers]: Wave 0 tests commit RED intentionally (Nyquist compliance) — plans 02/03 must satisfy contracts
+- [Phase 04-second-wave-issuers]: Module-level import of seed_usbank/seed_bilt guarantees ImportError until plan 02/03 ships
 
 ### Roadmap Evolution
 
@@ -103,6 +106,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-15T04:47:00.469Z
-Stopped at: Phase 4 context gathered
-Resume file: .planning/phases/04-second-wave-issuers/04-CONTEXT.md
+Last session: 2026-03-15T05:26:37.417Z
+Stopped at: Completed 04-second-wave-issuers/04-01-PLAN.md
+Resume file: None

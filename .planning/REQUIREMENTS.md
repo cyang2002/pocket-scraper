@@ -32,15 +32,15 @@ Requirements for the issuer expansion milestone.
 
 ### US Bank
 
-- [ ] **USB-01**: At least one US Bank card entry in cards.yaml with valid cardId from upstream API
-- [ ] **USB-02**: US Bank earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
-- [ ] **USB-03**: US Bank parser (or seed script) follows existing patterns
+- [x] **USB-01**: At least one US Bank card entry in cards.yaml with valid cardId from upstream API
+- [x] **USB-02**: US Bank earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
+- [x] **USB-03**: US Bank parser (or seed script) follows existing patterns
 
 ### Bilt
 
-- [ ] **BILT-01**: At least one Bilt card entry in cards.yaml with valid cardId from upstream API
-- [ ] **BILT-02**: Bilt earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
-- [ ] **BILT-03**: Bilt parser (or seed script) follows existing patterns
+- [x] **BILT-01**: At least one Bilt card entry in cards.yaml with valid cardId from upstream API
+- [x] **BILT-02**: Bilt earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
+- [x] **BILT-03**: Bilt parser (or seed script) follows existing patterns
 
 ## v2 Requirements
 
@@ -82,12 +82,12 @@ Which phases cover which requirements. Updated during roadmap creation.
 | DISC-01 | Phase 2 | Complete |
 | DISC-02 | Phase 2 | Complete |
 | DISC-03 | Phase 2 | Complete |
-| USB-01 | Phase 3 | Pending |
-| USB-02 | Phase 3 | Pending |
-| USB-03 | Phase 3 | Pending |
-| BILT-01 | Phase 3 | Pending |
-| BILT-02 | Phase 3 | Pending |
-| BILT-03 | Phase 3 | Pending |
+| USB-01 | Phase 3 | Complete |
+| USB-02 | Phase 3 | Complete |
+| USB-03 | Phase 3 | Complete |
+| BILT-01 | Phase 3 | Complete |
+| BILT-02 | Phase 3 | Complete |
+| BILT-03 | Phase 3 | Complete |
 
 **Coverage:**
 - v1 requirements: 17 total

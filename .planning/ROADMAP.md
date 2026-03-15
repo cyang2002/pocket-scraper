@@ -91,4 +91,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. Infrastructure | 1/1 | Complete | 2026-03-15 |
 | 2. First Wave Issuers | 4/4 | Complete | 2026-03-15 |
 | 3. LLM-Powered Earn Rate Extraction | 3/3 | Complete   | 2026-03-15 |
-| 4. Second Wave Issuers | 0/3 | Not started | - |
+| 4. Second Wave Issuers | 1/3 | In Progress|  |
