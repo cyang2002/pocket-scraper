@@ -74,7 +74,12 @@ Plans:
   1. Adding a US Bank card to cards.yaml and running the extractor writes correct earn rate rows to SQLite
   2. Adding a Bilt card to cards.yaml and running the extractor writes correct earn rate rows to SQLite
   3. No issuer-specific code required — cards.yaml entry + run is sufficient
-**Plans**: TBD
+**Plans**: 3 plans
+
+Plans:
+- [ ] 04-01-PLAN.md — Wave 1: create failing test scaffolds (test_cards_yaml.py extensions, test_seed_usbank.py, test_seed_bilt.py) — fail RED until implementations exist
+- [ ] 04-02-PLAN.md — US Bank: add cards.yaml entry, write seed_usbank.py (USB-01/02/03)
+- [ ] 04-03-PLAN.md — Bilt: add cards.yaml entry, write seed_bilt.py (BILT-01/02/03)
 
 ## Progress
 
@@ -86,4 +91,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. Infrastructure | 1/1 | Complete | 2026-03-15 |
 | 2. First Wave Issuers | 4/4 | Complete | 2026-03-15 |
 | 3. LLM-Powered Earn Rate Extraction | 3/3 | Complete   | 2026-03-15 |
-| 4. Second Wave Issuers | 0/? | Not started | - |
+| 4. Second Wave Issuers | 0/3 | Not started | - |
