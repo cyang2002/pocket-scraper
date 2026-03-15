@@ -47,3 +47,25 @@ def test_discover_entry():
         assert field in card, f"Missing field {field!r} in discover entry"
     assert card["issuer"] == "discover"
     assert isinstance(card["id"], str) and card["id"], "id must be a non-empty string"
+
+
+def test_usbank_entry():
+    cards_by_issuer = _load_by_issuer()
+    entries = cards_by_issuer.get("usbank")
+    assert entries, "No usbank entry found in cards.yaml"
+    card = entries[0]
+    for field in REQUIRED_FIELDS:
+        assert field in card, f"Missing field {field!r} in usbank entry"
+    assert card["issuer"] == "usbank"
+    assert isinstance(card["id"], str) and card["id"], "id must be a non-empty string"
+
+
+def test_bilt_entry():
+    cards_by_issuer = _load_by_issuer()
+    entries = cards_by_issuer.get("bilt")
+    assert entries, "No bilt entry found in cards.yaml"
+    card = entries[0]
+    for field in REQUIRED_FIELDS:
+        assert field in card, f"Missing field {field!r} in bilt entry"
+    assert card["issuer"] == "bilt"
+    assert isinstance(card["id"], str) and card["id"], "id must be a non-empty string"
