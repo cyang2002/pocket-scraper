@@ -14,21 +14,21 @@ Requirements for the issuer expansion milestone.
 
 ### Capital One
 
-- [ ] **CAPONE-01**: At least one Capital One card entry in cards.yaml with valid cardId from upstream API
-- [ ] **CAPONE-02**: Capital One earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
-- [ ] **CAPONE-03**: Capital One parser (or seed script) follows existing patterns — PARSERS table entry or seed_*.py file
+- [x] **CAPONE-01**: At least one Capital One card entry in cards.yaml with valid cardId from upstream API
+- [x] **CAPONE-02**: Capital One earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
+- [x] **CAPONE-03**: Capital One parser (or seed script) follows existing patterns — PARSERS table entry or seed_*.py file
 
 ### Citi
 
-- [ ] **CITI-01**: At least one Citi card entry in cards.yaml with valid cardId from upstream API
-- [ ] **CITI-02**: Citi earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
-- [ ] **CITI-03**: Citi parser (or seed script) follows existing patterns
+- [x] **CITI-01**: At least one Citi card entry in cards.yaml with valid cardId from upstream API
+- [x] **CITI-02**: Citi earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
+- [x] **CITI-03**: Citi parser (or seed script) follows existing patterns
 
 ### Discover
 
-- [ ] **DISC-01**: At least one Discover card entry in cards.yaml with valid cardId from upstream API
-- [ ] **DISC-02**: Discover earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
-- [ ] **DISC-03**: Discover parser (or seed script) follows existing patterns
+- [x] **DISC-01**: At least one Discover card entry in cards.yaml with valid cardId from upstream API
+- [x] **DISC-02**: Discover earn rates scraped live or seeded via script and stored in SQLite with correct canonical categories
+- [x] **DISC-03**: Discover parser (or seed script) follows existing patterns
 
 ### US Bank
 
@@ -73,15 +73,15 @@ Which phases cover which requirements. Updated during roadmap creation.
 |-------------|-------|--------|
 | INFRA-01 | Phase 1 | Complete |
 | INFRA-02 | Phase 1 | Complete |
-| CAPONE-01 | Phase 2 | Pending |
-| CAPONE-02 | Phase 2 | Pending |
-| CAPONE-03 | Phase 2 | Pending |
-| CITI-01 | Phase 2 | Pending |
-| CITI-02 | Phase 2 | Pending |
-| CITI-03 | Phase 2 | Pending |
-| DISC-01 | Phase 2 | Pending |
-| DISC-02 | Phase 2 | Pending |
-| DISC-03 | Phase 2 | Pending |
+| CAPONE-01 | Phase 2 | Complete |
+| CAPONE-02 | Phase 2 | Complete |
+| CAPONE-03 | Phase 2 | Complete |
+| CITI-01 | Phase 2 | Complete |
+| CITI-02 | Phase 2 | Complete |
+| CITI-03 | Phase 2 | Complete |
+| DISC-01 | Phase 2 | Complete |
+| DISC-02 | Phase 2 | Complete |
+| DISC-03 | Phase 2 | Complete |
 | USB-01 | Phase 3 | Pending |
 | USB-02 | Phase 3 | Pending |
 | USB-03 | Phase 3 | Pending |
