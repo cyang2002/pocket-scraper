@@ -37,3 +37,9 @@ cards:
     name: Citi Double Cash Card
     issuer: citi
     url: https://www.citi.com/credit-cards/citi-double-cash-credit-card
+
+  # TODO: fetch real ID from curl localhost:8080/api/cards?issuer=DISCOVER
+  - id: "FETCH_FROM_API"
+    name: Discover it Cash Back
+    issuer: discover
+    url: https://www.discover.com/credit-cards/cash-back/it-card.html
