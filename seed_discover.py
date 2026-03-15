@@ -22,8 +22,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 from db import ensure_schema, upsert_earn_rate, DB_PATH  # noqa: E402
 
-# TODO: replace with real 32-char hex from: curl localhost:8080/api/cards?issuer=DISCOVER
-CARD_ID = "FETCH_FROM_API"
+CARD_ID = "dae75a5609dea8f39f750f4b225d2c5c"
 
 RATES = [
     # NOTE: Discover it Cash Back has 5% on rotating quarterly categories

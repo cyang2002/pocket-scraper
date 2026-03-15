@@ -15,8 +15,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 from db import ensure_schema, upsert_earn_rate, DB_PATH  # noqa: E402
 
-# TODO: replace with real ID from: curl -s "localhost:8080/api/cards?issuer=CITI"
-CARD_ID = "FETCH_FROM_API"
+CARD_ID = "06b9a384d710e73db7f0ded7613c9c4b"
 
 RATES = [
     (CARD_ID, "other",  2.0, "1% when you buy + 1% as you pay on every purchase"),

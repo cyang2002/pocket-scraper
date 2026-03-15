@@ -14,8 +14,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 from db import ensure_schema, upsert_earn_rate, DB_PATH  # noqa: E402
 
-# TODO: replace with real ID from: curl -s "localhost:8080/api/cards?issuer=CAPITAL_ONE"
-CARD_ID = "FETCH_FROM_API"
+CARD_ID = "9aa036266b8cc7e7512a630efdecae0b"
 
 RATES = [
     # NOTE: 5x on flights also maps to 'travel' but UNIQUE(card_id, category) allows one row.
