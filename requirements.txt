@@ -1,6 +1,6 @@
 pyyaml
 beautifulsoup4
-playwright
+# playwright  # removable after crawl4ai-setup verification
 crawl4ai
 anthropic
 pytest
