@@ -59,7 +59,12 @@ Plans:
   2. crawl4ai renders each card page and passes HTML to Claude Haiku; no Playwright-specific parser code required per issuer
   3. Extracted categories are normalized through the existing canonical category system
   4. All existing Phase 2 cards (Capital One, Citi, Discover) plus Chase and Amex produce correct results
-**Plans**: TBD
+**Plans**: 3 plans
+
+Plans:
+- [ ] 03-01-PLAN.md — Wave 0: create failing test stubs for all LLM extractor behaviors
+- [ ] 03-02-PLAN.md — Implement llm_extractor.py (fetch, strip, Haiku call, fallback); update requirements.txt
+- [ ] 03-03-PLAN.md — Rewrite main.py, delete Phase 2 seed bridges, human-verify end-to-end
 
 ### Phase 4: Second Wave Issuers
 **Goal**: US Bank and Bilt each have at least one card with earn rates stored in SQLite using the LLM extraction system
