@@ -1,5 +1,7 @@
 pyyaml
 beautifulsoup4
 playwright
+crawl4ai
+anthropic
 pytest
 pytest-asyncio
