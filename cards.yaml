@@ -1,45 +1,590 @@
 cards:
-  - id: "57f8a819c3bb4c6aa494016703281f35"
-    name: Chase Sapphire Preferred
-    issuer: chase
-    url: https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred
+  # ── BANK OF AMERICA ──────────────────────────────────────────────────────────
+  - id: "f2d769efdbe2b9d8734787bc24297be6"
+    name: Bank of America Air France KLM
+    issuer: bofa
+    url: https://www.bankofamerica.com/credit-cards/products/air-france-credit-card/
 
-  - id: "3a9ea798ce73485fc8456280fd4b1816"
-    name: Chase Freedom Unlimited
-    issuer: chase
-    url: https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited
+  - id: "f2461735a56702c428c209486e2f9e55"
+    name: Bank of America Customized Cash Rewards
+    issuer: bofa
+    url: https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/
 
-  - id: "cafe43d37256bec116dff4be6cced2cf"
-    name: American Express Gold Card
-    issuer: amex
-    url: https://www.americanexpress.com/us/credit-cards/card/gold-card/
+  - id: "eb8bc1a6f86dc471aa0deeca619fbf59"
+    name: Bank of America Premium Rewards
+    issuer: bofa
+    url: https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/
 
-  - id: "04abf9273e03fbe626fe80a9ffd53523"
-    name: Blue Cash Preferred Card from American Express
-    issuer: amex
-    url: https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred-card-from-american-express/
+  - id: "20594480e9f5656485a12e13389f60c7"
+    name: Bank of America Premium Rewards Elite
+    issuer: bofa
+    url: https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/
+
+  - id: "fecfaab2c32f3edd5d97eafd8f3f19d6"
+    name: Bank of America Travel Rewards
+    issuer: bofa
+    url: https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/
+
+  - id: "98db04658d4deee69293bd67bd2fd341"
+    name: Bank of America Unlimited Cash Rewards
+    issuer: bofa
+    url: https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/
+
+  - id: "541d121bd20b148d43a8c896d0de6830"
+    name: Bank of America Free Spirit
+    issuer: bofa
+    url: https://www.bankofamerica.com/credit-cards/products/spirit-airlines-credit-card/
+
+  - id: "12a1230229f936ee5f7b2d333e796ab8"
+    name: Atmos Rewards Ascent
+    issuer: bofa
+    url: https://secure.bankofamerica.com/apply-credit-cards/public/icai-single/#/prefill/
+
+  - id: "2878b32104d7bf242496a8af56f33952"
+    name: Atmos Rewards Summit
+    issuer: bofa
+    url: https://secure.bankofamerica.com/apply-credit-cards/public/icai-single/#/prefill/
+
+  - id: "4f6d71dd4d06ff960cae0990b5efda21"
+    name: Bank of America Business Advantage Customized Cash Rewards
+    issuer: bofa
+    url: https://www.bankofamerica.com/smallbusiness/credit-cards/products/cash-rewards-business-credit-card/
+
+  - id: "a99aa675065459b90144275ac18d9ab1"
+    name: Bank of America Business Advantage Unlimited Cash Rewards
+    issuer: bofa
+    url: https://www.bankofamerica.com/smallbusiness/credit-cards/products/unlimited-cash-rewards-business-credit-card/
+
+  - id: "1e75cf9ca2ccded9a621d5e8f5630c3c"
+    name: Bank of America Business Advantage Travel Rewards
+    issuer: bofa
+    url: https://www.bankofamerica.com/smallbusiness/credit-cards/products/travel-rewards-business-credit-card/
+
+  - id: "9dce80bda519a8616ca4eb288d7cc693"
+    name: Bank of America Platinum Plus Business
+    issuer: bofa
+    url: https://www.bankofamerica.com/smallbusiness/credit-cards/products/platinum-plus-business-credit-card/
+
+  - id: "9e42d6cf9c6dcfda0cf7d5f5f015285d"
+    name: Atmos Rewards Business
+    issuer: bofa
+    url: https://secure.bankofamerica.com/applynow/welcome.go
+
+  # ── BARCLAYS ─────────────────────────────────────────────────────────────────
+  - id: "f2fcdd7db964fb3c55f6df704f5678c8"
+    name: Barclays AARP Essential Rewards
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/aarp-essential-rewards-mastercard/
+
+  - id: "fc80c887a321dde1faa7e9282c813683"
+    name: Barclays AARP Travel Rewards
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/aarp-travel-rewards-mastercard/
+
+  - id: "eddb365c3098a64170b9e4fb322b2a05"
+    name: Barclays Carnival World Mastercard
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/carnival-world-mastercard/
+
+  - id: "990a75f557890d22402183b20a8fe09d"
+    name: Barclays Emirates Skywards Premium World Elite
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/
+
+  - id: "e33253806e1da76436e527e3c7b6179d"
+    name: Barclays Emirates Skywards Rewards World Elite
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/
+
+  - id: "e33d8701c8e81d5befe82ec5ed5cda23"
+    name: Barclays Frontier Airlines World
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard/
+
+  - id: "44effaf95f470d31302d6f366207a543"
+    name: Barclays Hawaiian Airlines World Elite
+    issuer: barclays
+    url: https://cards.barclaycardus.com/?p=hawaiian
+
+  - id: "9cbc127f6a0a485b64a7ddb5ed52d931"
+    name: Barclays Hawaiian Airlines World Elite Business
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/credit-card/hawaiian-airlines/combo-app/hawaiian-bha-boh---combo-app/
+
+  - id: "d760441e47fada8604f084285fbaeb39"
+    name: Barclays JetBlue
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/jetblue-card/
+
+  - id: "499685453910108ad817d64f9728eb46"
+    name: Barclays JetBlue Business
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/jetblue-business-card/
+
+  - id: "fafac50a80daae929873eca389fafd15"
+    name: Barclays JetBlue Plus
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/
+
+  - id: "c7698b8b99a60ae3ccdd4d880ff5fe68"
+    name: Barclays JetBlue Premier
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/
+
+  - id: "fdd9a5b1485ab0f88d0abd28c32e3b89"
+    name: Barclays Lufthansa Miles & More World Elite
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard/
+
+  - id: "d0fa846548af110fa31bc7bfa25828df"
+    name: Barclays Upromise
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard/
+
+  - id: "6496ff471ffd822105f59ea276547110"
+    name: Barclays Wyndham Rewards Earner
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/credit-card/wyndham/visa-signature/booking-path-/-non-ic/1b5bc260-6895-438e-acab-81d5b277b0d9/?proveEnabled=false
+
+  - id: "ba9027fba78b5ca88e4d9471aa9e31bd"
+    name: Barclays Wyndham Rewards Earner Business
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card/
+
+  - id: "b910f422064772c65840288c632cf900"
+    name: Barclays Wyndham Rewards Earner Plus
+    issuer: barclays
+    url: https://www.wyndhamrewardscreditcard.com/earner-plus-card/
+
+  - id: "b52f6b684aec5d5b2465c27e6ccd1adc"
+    name: Barclays Breeze
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/breeze-airways/
+
+  - id: "274b5ad3d42b14ff81fb588dd8938aa6"
+    name: Barclays Xbox Mastercard
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/xbox-mastercard/
+
+  # ── BREX ─────────────────────────────────────────────────────────────────────
+  - id: "be49d60cb01b9d5c3e919e6c570e9a48"
+    name: Brex Business
+    issuer: brex
+    url: https://www.brex.com/product/rewards
+
+  # ── CAPITAL ONE ──────────────────────────────────────────────────────────────
+  - id: "66f7413248c7f2c61ce1e8008685eac2"
+    name: Capital One Quicksilver
+    issuer: capitalone
+    url: https://www.capitalone.com/credit-cards/quicksilver/
+
+  - id: "2d16431e0caee645b420cc3d3255b2ee"
+    name: Capital One Savor
+    issuer: capitalone
+    url: https://www.capitalone.com/credit-cards/savor/
+
+  - id: "4a7a8036e514f187ca7c41b31925251e"
+    name: Capital One Venture Rewards
+    issuer: capitalone
+    url: https://www.capitalone.com/credit-cards/venture/
 
   - id: "9aa036266b8cc7e7512a630efdecae0b"
     name: Capital One Venture X
     issuer: capitalone
     url: https://www.capitalone.com/credit-cards/venture-x/
 
+  - id: "d0298263cc453d34160558a93fd1bcb2"
+    name: Capital One VentureOne
+    issuer: capitalone
+    url: https://www.capitalone.com/credit-cards/ventureone/
+
+  - id: "d4955a21df61a45ad86c3d60c58b91fc"
+    name: Capital One Spark 1.5% Cash Select
+    issuer: capitalone
+    url: https://www.capitalone.com/small-business/credit-cards/spark-cash-select/
+
+  - id: "c8d364bb32a8d2f6a359cf57a5e58cde"
+    name: Capital One Spark 1.5% Miles Select
+    issuer: capitalone
+    url: https://www.capitalone.com/small-business/credit-cards/spark-miles-select/
+
+  - id: "9bd7d14db16dcc106d2eb062b08bf15f"
+    name: Capital One Spark 2% Cash Plus
+    issuer: capitalone
+    url: https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/
+
+  - id: "e48261ce7908f2ed8403245217f44de7"
+    name: Capital One Spark 2x Miles
+    issuer: capitalone
+    url: https://www.capitalone.com/small-business/credit-cards/spark-miles/
+
+  - id: "1d2ff07648fdd4b06d89ef0309f1c4cb"
+    name: Capital One Venture X Business
+    issuer: capitalone
+    url: https://www.capitalone.com/small-business/credit-cards/lp/sem/venture-x-business/
+
+  # ── CHASE ────────────────────────────────────────────────────────────────────
+  - id: "57f8a819c3bb4c6aa494016703281f35"
+    name: Chase Sapphire Preferred
+    issuer: chase
+    url: https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred
+
+  - id: "77e3ef2fc9c35498ba1a3f46a63235cb"
+    name: Chase Sapphire Reserve
+    issuer: chase
+    url: https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve
+
+  - id: "5d8c589d1e7c1294d04fa6e4a2685624"
+    name: Chase Sapphire Reserve Business
+    issuer: chase
+    url: https://creditcards.chase.com/business-credit-cards/sapphire/reserve
+
+  - id: "3a9ea798ce73485fc8456280fd4b1816"
+    name: Chase Freedom Unlimited
+    issuer: chase
+    url: https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited
+
+  - id: "6ba7f561f6a4f7f2934bec25bd9a3130"
+    name: Chase Freedom Flex
+    issuer: chase
+    url: https://creditcards.chase.com/cash-back-credit-cards/freedom/flex
+
+  - id: "8ec7f405d03afa62eaeea7e197a29e8a"
+    name: Chase Ink Business Cash
+    issuer: chase
+    url: https://creditcards.chase.com/business-credit-cards/ink/cash
+
+  - id: "c80cdb77c3eda940e2a36abb4f943c69"
+    name: Chase Ink Business Preferred
+    issuer: chase
+    url: https://creditcards.chase.com/business-credit-cards/ink/business-preferred
+
+  - id: "4a1c1e46f145b76fcc72ebd391fc5766"
+    name: Chase Ink Business Unlimited
+    issuer: chase
+    url: https://creditcards.chase.com/business-credit-cards/ink/unlimited
+
+  - id: "94c9b624738adce05fbe0e5bfc5d620e"
+    name: Chase Ink Business Premier
+    issuer: chase
+    url: https://creditcards.chase.com/business-credit-cards/ink/premier
+
+  - id: "fb5e3887059d5d8600b2a5eaed7ddaf7"
+    name: Chase Marriott Bonvoy Bountiful
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful
+
+  - id: "918c978a06c7c36f9a321b2efa0ff974"
+    name: Chase Marriott Bonvoy Bold
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold
+
+  - id: "6a4a30b866d4d37216b9d586a15ad1cc"
+    name: Chase Marriott Bonvoy Boundless
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless
+
+  - id: "32a0c8c7eda25330e2c176589e386d7f"
+    name: Chase Southwest Plus
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/southwest/plus
+
+  - id: "76e73a4afe8dfc1f8f1be1e345d7eca8"
+    name: Chase Southwest Premier
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/southwest/premier
+
+  - id: "169256a9988f3161381ee6a9ebe6667e"
+    name: Chase Southwest Priority
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/southwest/priority
+
+  - id: "f86d26bad5af78feff0335845003c47e"
+    name: Chase Southwest Premier Business
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/southwest/premier
+
+  - id: "85cd2b7d172e494eefad5b2ab012f21c"
+    name: Chase United Explorer
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/united/united-explorer
+
+  - id: "4071699fe4b21cafb02cf8b2c9c57c86"
+    name: Chase United Gateway
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/united/united-gateway
+
+  - id: "34ab99720941eaa2a1671e5b3a996b19"
+    name: Chase United Quest
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/united/united-quest
+
+  - id: "d2517ce6b72999e14f50c399347100ed"
+    name: Chase United Club
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/united/club-infinite
+
+  - id: "8101f7827e3a1e797b09653f117b72d9"
+    name: Chase United Business
+    issuer: chase
+    url: https://creditcards.chase.com/business-credit-cards/united/united-business-card
+
+  - id: "80c6aca49a0e1442d51635c316f4a5ff"
+    name: Chase United Club Business
+    issuer: chase
+    url: https://creditcards.chase.com/business-credit-cards/united/united-club-business
+
+  - id: "40192e08e31f059d91a108ff09ec5dd5"
+    name: Chase IHG Premier
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier
+
+  - id: "bc82fb7022c639f90b9378410127b9e6"
+    name: Chase IHG Premier Business
+    issuer: chase
+    url: https://creditcards.chase.com/business-credit-cards/IHG/business-premier
+
+  - id: "2c6c7e215b4a1e791250d1fb48997e02"
+    name: Chase IHG Traveler
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/traveler
+
+  - id: "d378a38b56d4c9bd5e1ad184a6ce84f0"
+    name: Chase World of Hyatt
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/hyatt
+
+  - id: "0d9d833e7298ab0f1892a4035686fa06"
+    name: Chase World of Hyatt Business
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card
+
+  - id: "f4d8c429f58f9f74944a9108bcae4a22"
+    name: Chase Amazon Prime
+    issuer: chase
+    url: https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards
+
+  - id: "7662e34a89a906b869b93bb12a2e1b3b"
+    name: Chase Aeroplan
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan
+
+  - id: "dcafcac45d86331a7f6b9cfdb980b81e"
+    name: Chase Aer Lingus Visa Signature
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus
+
+  - id: "7b06f0b6a307509b71862ffa5933ef0b"
+    name: Chase British Airways Visa Signature
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/avios/british-airways
+
+  - id: "60c2e7b4bc2e526bf38dac5be5f4433c"
+    name: Chase Iberia Visa Signature
+    issuer: chase
+    url: https://creditcards.chase.com/travel-credit-cards/avios/iberia
+
+  - id: "cd81837eb0aedd4752197e044e77381a"
+    name: Chase Disney Premier Visa
+    issuer: chase
+    url: https://creditcards.chase.com/rewards-credit-cards/disney/premier
+
+  - id: "12a1578aeb5bfcdd3bc794154ad1f6cc"
+    name: Chase Disney Visa
+    issuer: chase
+    url: https://creditcards.chase.com/rewards-credit-cards/disney/rewards
+
+  # ── CITI ─────────────────────────────────────────────────────────────────────
   - id: "06b9a384d710e73db7f0ded7613c9c4b"
-    name: Citi Double Cash Card
+    name: Citi Double Cash
     issuer: citi
     url: https://www.citi.com/credit-cards/citi-double-cash-credit-card
 
+  - id: "49fe6c73c0e823a89346979f50d5b981"
+    name: Citi Custom Cash
+    issuer: citi
+    url: https://www.citi.com/credit-cards/citi-custom-cash-credit-card
+
+  - id: "d7e2e5b5e595ca6510c101349c914513"
+    name: Citi Strata Premier
+    issuer: citi
+    url: https://www.citi.com/credit-cards/citi-strata-premier-credit-card
+
+  - id: "19c94f90056968ebde2882f7bb0f1010"
+    name: Citi Strata Elite
+    issuer: citi
+    url: https://www.citi.com/credit-cards/citi-strata-elite-credit-card
+
+  - id: "cbc737da5cbd44575dec6325bbbd8688"
+    name: Citi Strata
+    issuer: citi
+    url: https://www.citi.com/credit-cards/citi-strata-credit-card
+
+  - id: "3543149f6555df6f7e4974923c55d853"
+    name: Citi AAdvantage Executive World Elite
+    issuer: citi
+    url: https://creditcards.aa.com/credit-cards/citi-executive-card-american-airlines-direct/
+
+  - id: "196b33e005dd1bc8e1c505f2bf98a1d1"
+    name: Citi AAdvantage MileUp
+    issuer: citi
+    url: https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card
+
+  - id: "a497d6ba509538db9e3e4a3e5e313fe9"
+    name: Citi AAdvantage Platinum Select World Elite
+    issuer: citi
+    url: https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/
+
+  - id: "c6b04cf07dd821ddcfba3dbe398a4b31"
+    name: Citi AAdvantage Globe World Elite
+    issuer: citi
+    url: https://creditcards.aa.com/credit-cards/citi-globe-card-american-airlines-direct/
+
+  - id: "f6ff3383cc6c52a81eb4715eb8d5de03"
+    name: Citi AAdvantage Business World Elite
+    issuer: citi
+    url: https://creditcards.aa.com/credit-cards/citi-business-card-american-airlines-direct/
+
+  - id: "d4bbd57e45d6a6ddb445ddec4e781d7c"
+    name: Citi AT&T Points Plus
+    issuer: citi
+    url: https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card
+
+  # ── COMENITY ─────────────────────────────────────────────────────────────────
+  - id: "eb573cdc20d07fc2d60e8528f73cafb0"
+    name: AAA Daily Advantage Visa
+    issuer: comenity
+    url: https://card.creditcard.acg.aaa.com/credit/welcome.do?exp=&lang=en&redirect=welcomeACG
+
+  # ── DISCOVER ─────────────────────────────────────────────────────────────────
   - id: "dae75a5609dea8f39f750f4b225d2c5c"
     name: Discover it Cash Back
     issuer: discover
     url: https://www.discover.com/credit-cards/cash-back/it-card.html
 
-  - id: "FETCH_FROM_API"
-    name: U.S. Bank Cash+ Visa Signature
-    issuer: usbank
-    url: https://www.usbank.com/credit-cards/cash-plus-visa-credit-card.html
+  # ── FIRST (CARDLESS / AVIANCA / LATAM / ANA) ─────────────────────────────────
+  - id: "73015adf7b2ca52331e05203c4ad5462"
+    name: LATAM Airlines Visa
+    issuer: first
+    url: https://latampass.latam.com/en_us/earn-miles/latam-airlines-credit-cards
 
-  - id: "FETCH_FROM_API"
+  - id: "7e578b54e8976a7b9027124c56b2377f"
+    name: LATAM Airlines World Elite Mastercard
+    issuer: first
+    url: https://latampass.latam.com/en_us/earn-miles/latam-airlines-credit-cards
+
+  - id: "684de802ca5bf73c791a752537da84c5"
+    name: Cardless Qatar Airways Visa Signature
+    issuer: first
+    url: https://www.cardless.com/cards/qatar/compare
+
+  - id: "ea277f6af8a60065a83e5f16569dcce8"
+    name: Cardless Qatar Airways Visa Infinite
+    issuer: first
+    url: https://www.cardless.com/cards/qatar/compare
+
+  # ── FNBO ─────────────────────────────────────────────────────────────────────
+  - id: "1f13c36d3b8218b1a22d5ab050d30b09"
+    name: Amtrak Guest Rewards Visa
+    issuer: fnbo
+    url: https://www.amtrak.com/credit-card
+
+  - id: "4a2f48392c94bc6b0ef9b6d30153bddc"
+    name: Amtrak Guest Rewards Preferred Visa
+    issuer: fnbo
+    url: https://www.amtrak.com/credit-card/preferred
+
+  - id: "1b70fa39672eb066b7a3a5092888e7b2"
+    name: Best Western Rewards Visa
+    issuer: fnbo
+    url: https://www.bestwestern.com/en_US/about/best-western-rewards/credit-card.html
+
+  - id: "cf10cfcfab787460b24ecbf8b76f7bdc"
+    name: Best Western Rewards Premium Visa
+    issuer: fnbo
+    url: https://www.bestwestern.com/en_US/about/best-western-rewards/credit-card.html
+
+  # ── PENFED ───────────────────────────────────────────────────────────────────
+  - id: "879d4dccd8e59ba55a3a688adeb2c773"
+    name: PenFed Power Cash Rewards Visa Signature
+    issuer: penfed
+    url: https://www.penfed.org/credit-cards/power-cash-rewards-visa-signature
+
+  - id: "2743ba5aabdadc15aa6bd046f1b71a5c"
+    name: PenFed Platinum Rewards Visa Signature
+    issuer: penfed
+    url: https://www.penfed.org/credit-cards/platinum-rewards-visa-signature
+
+  - id: "9afcb83bfffcdc108fc3ac90a8b384da"
+    name: PenFed Pathfinder Rewards Visa Signature
+    issuer: penfed
+    url: https://www.penfed.org/credit-cards/pathfinder-rewards-visa-signature
+
+  # ── PNC ──────────────────────────────────────────────────────────────────────
+  - id: "dfaa58e5c67e69cb711960cfd4567f9c"
+    name: PNC Cash Rewards Visa Signature Business
+    issuer: pnc
+    url: https://www.pnc.com/en/small-business/borrowing/business-credit-cards/pnc-cash-rewards-visa-signature-business-credit-card.html#tabs-aeda9c91fc-item-9c5e2ad4c2-tab
+
+  # ── SYNCHRONY ────────────────────────────────────────────────────────────────
+  - id: "0d2caa1705cde187692a28873930c605"
+    name: Cathay Pacific Visa Signature
+    issuer: synchrony
+    url: https://www.cathaypacific.com/cx/en_US/credit-card.html
+
+  - id: "06b77b791c904e42695dd12747e89cd8"
+    name: Virgin Red Rewards Mastercard
+    issuer: synchrony
+    url: https://virginred.com/earn/virgin-red-rewards-mastercard
+
+  - id: "25e394e76617c0a660b48d7c5c4449ea"
+    name: Amazon Prime Store Card
+    issuer: synchrony
+    url: https://www.amazon.com/Prime-Store-Card
+
+
+  # ── WELLS FARGO ──────────────────────────────────────────────────────────────
+  - id: "df2960b75b50536daa6e05a33479b198"
+    name: Wells Fargo Active Cash
+    issuer: wellsfargo
+    url: https://www.wellsfargo.com/credit-cards/active-cash/
+
+  - id: "ce08e0bddd774433cb77be87f5d6af76"
+    name: Wells Fargo Autograph
+    issuer: wellsfargo
+    url: https://www.wellsfargo.com/credit-cards/autograph/
+
+  - id: "d1fcd95962c94d1b56d691fda30acead"
+    name: Wells Fargo Autograph Journey
+    issuer: wellsfargo
+    url: https://www.wellsfargo.com/credit-cards/autograph-journey/
+
+  - id: "2745fd62ecf1bba1056f7933b1ab285e"
+    name: Wells Fargo Choice Privileges
+    issuer: wellsfargo
+    url: https://www.wellsfargo.com/credit-cards/choice-privileges/
+
+  - id: "c68bed03d88b439b70c905e490757271"
+    name: Wells Fargo Choice Privileges Select
+    issuer: wellsfargo
+    url: https://www.wellsfargo.com/credit-cards/choice-privileges-select/
+
+  - id: "c077a47639c7b47d1895200c72588ee3"
     name: Bilt Mastercard
     issuer: bilt
-    url: https://www.biltrewards.com/card
+    url: https://www.bilt.com/rewards/travel
+
+  - id: "546dccf995e97f42d656d069c95efacf"
+    name: Wells Fargo Expedia One Key
+    issuer: wellsfargo
+    url: https://www.wellsfargo.com/credit-cards/expedia/
+
+  - id: "dfdf46ff6cbfcea7b738c7092e00af78"
+    name: Wells Fargo Expedia One Key+
+    issuer: wellsfargo
+    url: https://www.wellsfargo.com/credit-cards/expedia-plus/
+
+  - id: "429640c66f9a2e3bd077978aa5a1f0aa"
+    name: Wells Fargo Signify Business Cash
+    issuer: wellsfargo
+    url: https://www.wellsfargo.com/credit-cards/business/signify/

@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from db import DB_PATH, ensure_schema, upsert_earn_rate
 
-CARD_ID = "FETCH_FROM_API"
+CARD_ID = "78726438553c1f6b63383f3bac6df57b"
 
 RATES = [
     (CARD_ID, "dining",           5.0, True,  "One of two 5% categories chosen by cardholder each quarter; capped at $2,000 combined per quarter then 1%"),
