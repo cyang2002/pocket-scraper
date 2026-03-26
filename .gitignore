@@ -8,6 +8,7 @@ venv/
 
 # Data — SQLite DB is local, not committed
 data/
+pocket.db
 
 # Dev artifacts
 html_dumps/

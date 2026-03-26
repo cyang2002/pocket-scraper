@@ -1,4 +1,160 @@
 cards:
+  # ── AMERICAN EXPRESS ─────────────────────────────────────────────────────────
+  - id: "6980c320c341292b63273e4362601aa8"
+    name: Amex Blue Cash Everyday
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/
+
+  - id: "04abf9273e03fbe626fe80a9ffd53523"
+    name: Amex Blue Cash Preferred
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/
+
+  - id: "b628058009b9f1a24093028750e18112"
+    name: Amex Blue Cash Preferred (Morgan Stanley)
+    issuer: amex
+    url: https://us.etrade.com/l/morgan-stanley-blue-cash-preferred
+
+  - id: "cafe43d37256bec116dff4be6cced2cf"
+    name: Amex Gold
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/gold-card/
+
+  - id: "ad9a96ed5f730a79d0171f1f8ca92d0c"
+    name: Amex Green
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/green/
+
+  - id: "ec1872dfd8a65491a33bae2da4dd487f"
+    name: Amex Platinum
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/platinum/
+
+  - id: "7eb93f5f9ab64e1c12b82ec8822c25ef"
+    name: Amex Platinum (Schwab)
+    issuer: amex
+    url: https://www.schwab.com/credit-cards/platinum-card
+
+  - id: "ab55a96910ffc7f31fc1605c99430ec5"
+    name: Amex Platinum (Morgan Stanley)
+    issuer: amex
+    url: https://us.etrade.com/l/morgan-stanley-platinum
+
+  - id: "a3b091353bd1a45ad58f75e5287f1fd6"
+    name: Amex Schwab Investor
+    issuer: amex
+    url: https://www.schwab.com/public/schwab/investing/accounts_products/credit_cards
+
+  - id: "6ca9fd6caab5364f72928dd5ba04bb58"
+    name: Amex Rakuten
+    issuer: amex
+    url: https://www.rakuten.com/american-express-card/
+
+  - id: "90436ebe63417596fbc6cb5b7e5a2e8c"
+    name: Amex Delta SkyMiles Blue
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/
+
+  - id: "99d4ec3c5bcd51b70b83b4b792af3ef6"
+    name: Amex Delta SkyMiles Gold
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/
+
+  - id: "bdf4ae17ff6808592f785fff3ae81a2a"
+    name: Amex Delta SkyMiles Platinum
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/
+
+  - id: "2a3949c2232cf6646a59531728264a5c"
+    name: Amex Delta SkyMiles Reserve
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/
+
+  - id: "0710239dc6fbd92077bce7118572e217"
+    name: Amex Hilton Honors
+    issuer: amex
+    url: https://www.hilton.com/en/hilton-honors/credit-cards/
+
+  - id: "f6c6aa50b533b758df7be5151d805571"
+    name: Amex Hilton Honors Surpass
+    issuer: amex
+    url: https://www.hilton.com/en/hilton-honors/credit-cards/
+
+  - id: "59c1e4c423d078c91e9b7c51d72e893d"
+    name: Amex Hilton Honors Aspire
+    issuer: amex
+    url: https://www.hilton.com/en/hilton-honors/credit-cards/
+
+  - id: "653b14a655f4edc9bfc0332e9370e139"
+    name: Amex Marriott Bonvoy Bevy
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/
+
+  - id: "4d2115812f09d194440ef99b1a5210cd"
+    name: Amex Marriott Bonvoy Brilliant
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/
+
+  - id: "a37efd1da4e7f0d468c87d3b6f021250"
+    name: Amex Blue Business Cash
+    issuer: amex
+    url: https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/
+
+  - id: "a851f08b98f839a01a7e8fa367d8b8be"
+    name: Amex Blue Business Plus
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/
+
+  - id: "aff8fcfdc6a69cef4936e1e474820516"
+    name: Amex Business Green
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex/
+
+  - id: "191f603ca5af9306d5db0fb208e9a646"
+    name: Amex Business Gold
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/
+
+  - id: "656a6a4296d40de4c62cc3ec888e5018"
+    name: Amex Business Platinum
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/
+
+  - id: "509a09cbd31edd8df85928d044ef7802"
+    name: Amex Delta SkyMiles Gold Business
+    issuer: amex
+    url: https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/
+
+  - id: "1e9c3dae029612a7a40adf6144bf43d4"
+    name: Amex Delta SkyMiles Platinum Business
+    issuer: amex
+    url: https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum/
+
+  - id: "a8032dfcc9bc6af82eb1a0a487e710b5"
+    name: Amex Delta SkyMiles Reserve Business
+    issuer: amex
+    url: https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/
+
+  - id: "434df114291a974c876d58cf79158376"
+    name: Amex Hilton Honors Business
+    issuer: amex
+    url: https://www.hilton.com/en/hilton-honors/credit-cards/
+
+  - id: "1129280627d633940e575deabdaa105f"
+    name: Amex Marriott Bonvoy Business
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/
+
+  - id: "9bf8d331ae97a8ddc47ef3d22dcaf213"
+    name: Amex Lowes Business
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/lowes-credit-cards/
+
+  - id: "15cc2b7c31596c0112cfba30180ab739"
+    name: Amex Amazon Business
+    issuer: amex
+    url: https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amazon-business-card/
+
   # ── BANK OF AMERICA ──────────────────────────────────────────────────────────
   - id: "f2d769efdbe2b9d8734787bc24297be6"
     name: Bank of America Air France KLM
@@ -165,6 +321,16 @@ cards:
     name: Barclays Xbox Mastercard
     issuer: barclays
     url: https://cards.barclaycardus.com/banking/cards/xbox-mastercard/
+
+  - id: "bb54057b74adc9514885254a82fd8634"
+    name: Barclays AAdvantage Aviator Red World Elite
+    issuer: barclays
+    url: https://cards.barclaycardus.com/banking/cards/aadvantage-aviator-red-world-elite-mastercard/
+
+  - id: "4b3dee677718c19aace2e927e6e26704"
+    name: Barclays AAdvantage Aviator World Elite Business
+    issuer: barclays
+    url: https://creditcards.aa.com/barclay-credit-card-aviator-business-american-airlines-aadvantage/
 
   # ── BREX ─────────────────────────────────────────────────────────────────────
   - id: "be49d60cb01b9d5c3e919e6c570e9a48"
@@ -394,6 +560,11 @@ cards:
     issuer: chase
     url: https://creditcards.chase.com/rewards-credit-cards/disney/rewards
 
+  - id: "682a4f0c425d15b5ca34214378cfc3de"
+    name: Chase Southwest Performance Business
+    issuer: chase
+    url: https://creditcards.chase.com/business-credit-cards/southwest/performance-business
+
   # ── CITI ─────────────────────────────────────────────────────────────────────
   - id: "06b9a384d710e73db7f0ded7613c9c4b"
     name: Citi Double Cash
@@ -456,6 +627,11 @@ cards:
     issuer: comenity
     url: https://card.creditcard.acg.aaa.com/credit/welcome.do?exp=&lang=en&redirect=welcomeACG
 
+  - id: "6862ac82f65ac34d31032dbe0cf1e87b"
+    name: AAA Travel Advantage
+    issuer: comenity
+    url: https://www.ace.aaa.com/financial/aaa-credit-card.html
+
   # ── DISCOVER ─────────────────────────────────────────────────────────────────
   - id: "dae75a5609dea8f39f750f4b225d2c5c"
     name: Discover it Cash Back
@@ -482,6 +658,21 @@ cards:
     name: Cardless Qatar Airways Visa Infinite
     issuer: first
     url: https://www.cardless.com/cards/qatar/compare
+
+  - id: "1babfb0011a010a6149965531021ad2e"
+    name: Avianca LifeMiles
+    issuer: first
+    url: https://www.lifemiles.com/discover/landing-page/avianca-lifemiles-creditcard
+
+  - id: "0bcc80cc6922e7c7d89e9c9b2efcd9e1"
+    name: Avianca LifeMiles Elite
+    issuer: first
+    url: https://www.lifemiles.com/discover/landing-page/avianca-lifemiles-creditcard
+
+  - id: "0b3a9849575c68ce5cbf31aad08f015e"
+    name: ANA Card USA Plus
+    issuer: first
+    url: https://www.anacardusa.com/en/
 
   # ── FNBO ─────────────────────────────────────────────────────────────────────
   - id: "1f13c36d3b8218b1a22d5ab050d30b09"
@@ -588,3 +779,70 @@ cards:
     name: Wells Fargo Signify Business Cash
     issuer: wellsfargo
     url: https://www.wellsfargo.com/credit-cards/business/signify/
+
+  # ── US BANK ──────────────────────────────────────────────────────────────────
+  - id: "9a35bfe5845f7f9909244b1e3549b7e1"
+    name: US Bank Altitude Connect
+    issuer: usbank
+    url: https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html
+
+  - id: "b523a3cc7d6d355737b1c4dda1eb7a04"
+    name: US Bank Altitude Go
+    issuer: usbank
+    url: https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html
+
+  - id: "78726438553c1f6b63383f3bac6df57b"
+    name: US Bank Cash+
+    issuer: usbank
+    url: https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html
+
+  - id: "8de694e89b9c26c9f72fc7450c66665b"
+    name: US Bank Shopper Cash Rewards
+    issuer: usbank
+    url: https://www.usbank.com/credit-cards/shopper-cash-rewards-visa-signature-credit-card.html
+
+  - id: "90d9bd31d33bc6cfbdb1eb0962cbce57"
+    name: US Bank Skypass Blue
+    issuer: usbank
+    url: https://www.skypassvisa.com/credit/visaSkyBlueCard.do
+
+  - id: "824f4be5b9f38164fb8f44522467876e"
+    name: US Bank Skypass
+    issuer: usbank
+    url: https://www.skypassvisa.com/credit/visaSignatureCard.do
+
+  - id: "aceef720d7ec6cf06ee46865fc39d612"
+    name: US Bank Skypass Select
+    issuer: usbank
+    url: https://www.skypassvisa.com/credit/visaSelectCard.do
+
+  - id: "3d777bda73262fa43b11626eb383f9ab"
+    name: US Bank Business Altitude Power
+    issuer: usbank
+    url: https://www.usbank.com/business-banking/business-credit-cards/business-altitude-power-world-elite-mastercard.html
+
+  - id: "1e6ddb097a524ce3b68719ae6c5eb1e8"
+    name: US Bank Business Altitude Connect
+    issuer: usbank
+    url: https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect-world-elite-mastercard.html
+
+  - id: "4899141df2aa46191c192c6f216b74cf"
+    name: US Bank Business Leverage
+    issuer: usbank
+    url: https://www.usbank.com/business-banking/business-credit-cards/business-leverage-rewards-credit-card.html
+
+  - id: "a9fe40efecc22039a980c039bb6841be"
+    name: US Bank Business Triple Cash Rewards
+    issuer: usbank
+    url: https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html
+
+  - id: "cf146925642ec392eee6c924cfc7ec0d"
+    name: US Bank Skypass Business
+    issuer: usbank
+    url: https://www.skypassvisa.com/credit/visaBusinessCard.do
+
+  # ── WEB BANK ─────────────────────────────────────────────────────────────────
+  - id: "eb105ba41f6ad2ea3b5f151f03f3dcfa"
+    name: Gemini Credit Card
+    issuer: webbank
+    url: https://www.gemini.com/credit-card

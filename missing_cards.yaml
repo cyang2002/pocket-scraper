@@ -1,0 +1,41 @@
+cards:
+- id: 44effaf95f470d31302d6f366207a543
+  issuer: barclays
+  name: Barclays Hawaiian Airlines World Elite
+  url: https://cards.barclaycardus.com/?p=hawaiian
+- id: 499685453910108ad817d64f9728eb46
+  issuer: barclays
+  name: Barclays JetBlue Business
+  url: https://cards.barclaycardus.com/banking/cards/jetblue-business-card/
+- id: c7698b8b99a60ae3ccdd4d880ff5fe68
+  issuer: barclays
+  name: Barclays JetBlue Premier
+  url: https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/
+- id: fdd9a5b1485ab0f88d0abd28c32e3b89
+  issuer: barclays
+  name: Barclays Lufthansa Miles & More World Elite
+  url: https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard/
+- id: bb54057b74adc9514885254a82fd8634
+  issuer: barclays
+  name: Barclays AAdvantage Aviator Red World Elite
+  url: https://cards.barclaycardus.com/banking/cards/aadvantage-aviator-red-world-elite-mastercard/
+- id: d378a38b56d4c9bd5e1ad184a6ce84f0
+  issuer: chase
+  name: Chase World of Hyatt
+  url: https://creditcards.chase.com/travel-credit-cards/hyatt
+- id: 1babfb0011a010a6149965531021ad2e
+  issuer: first
+  name: Avianca LifeMiles
+  url: https://www.lifemiles.com/discover/landing-page/avianca-lifemiles-creditcard
+- id: 0bcc80cc6922e7c7d89e9c9b2efcd9e1
+  issuer: first
+  name: Avianca LifeMiles Elite
+  url: https://www.lifemiles.com/discover/landing-page/avianca-lifemiles-creditcard
+- id: 879d4dccd8e59ba55a3a688adeb2c773
+  issuer: penfed
+  name: PenFed Power Cash Rewards Visa Signature
+  url: https://www.penfed.org/credit-cards/power-cash-rewards-visa-signature
+- id: 9afcb83bfffcdc108fc3ac90a8b384da
+  issuer: penfed
+  name: PenFed Pathfinder Rewards Visa Signature
+  url: https://www.penfed.org/credit-cards/pathfinder-rewards-visa-signature
